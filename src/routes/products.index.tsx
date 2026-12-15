@@ -1,7 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { Search, X } from "lucide-react";
-import { CTASection, PageHero } from "@/components/layout/Sections";
+import { PageHero } from "@/components/layout/Sections";
+import { CustomSolutionsBanner } from "@/components/product/CustomSolutionsBanner";
 import { ProductCard } from "@/components/product/ProductCard";
 import { allProducts, categories } from "@/lib/catalog";
 
@@ -50,7 +51,7 @@ function ProductsPage() {
         image="/images/banner-accessories.jpg"
       />
 
-      <section className="shell mt-12">
+      <section id="product-catalogue" className="shell mt-12 scroll-mt-32">
         <div className="rounded-3xl border border-border bg-card p-4 shadow-soft sm:p-6">
           <div className="relative">
             <Search
@@ -103,7 +104,7 @@ function ProductsPage() {
         ) : null}
       </section>
 
-      <CTASection />
+      <CustomSolutionsBanner />
     </>
   );
 }
