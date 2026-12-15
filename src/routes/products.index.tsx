@@ -82,7 +82,7 @@ function ProductsPage() {
           </div>
           <fieldset className="mt-5 min-w-0">
             <legend className="mb-3 text-sm font-semibold text-foreground">Filter by category</legend>
-            <div className="flex flex-wrap gap-2">
+            <div className="flex gap-2 overflow-x-auto py-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:flex-wrap lg:overflow-visible">
               <FilterChip label="All Products" value="all" active={active} onSelect={setActive} />
               {categories.map((c) => (
                 <FilterChip key={c.slug} label={c.name} value={c.slug} active={active} onSelect={setActive} />
@@ -125,7 +125,7 @@ function FilterChip({
       type="button"
       onClick={() => onSelect(value)}
       aria-pressed={on}
-      className={`rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
+      className={`shrink-0 whitespace-nowrap rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
         on ? "bg-primary text-primary-foreground" : "border border-border text-primary hover:bg-accent"
       }`}
     >
