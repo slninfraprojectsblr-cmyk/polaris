@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { CheckCircle2, Mail, MapPin, Quote } from "lucide-react";
 import { SectionHeading } from "@/components/layout/Sections";
 import { CategoryCarousel } from "@/components/layout/CategoryCarousel";
-import { ProductCard } from "@/components/product/ProductCard";
+import { CardCarousel, CarouselCardContent, CarouselItem, carouselCardClassName } from "@/components/layout/CardCarousel";
 import {
   advantages,
   categories,
@@ -107,6 +107,24 @@ function HomePage() {
 
       <div className="flow-root">
         <CategoryCarousel categories={categories} />
+        <CardCarousel
+          eyebrow="Featured Products"
+          title="Specified by merchandising teams across Canada"
+          label="featured products"
+          action={
+            <Link to="/products" className="mr-2 text-sm font-semibold text-primary hover:underline">
+              View all products →
+            </Link>
+          }
+        >
+          {featuredProducts.map((product) => (
+            <CarouselItem key={product.slug}>
+              <Link to="/product/$slug" params={{ slug: product.slug }} className={carouselCardClassName}>
+                <CarouselCardContent image={product.gallery[0] ?? ""} title={product.name} />
+              </Link>
+            </CarouselItem>
+          ))}
+        </CardCarousel>
 
         <section className="shell mt-24">
           <div className="grid gap-8 rounded-3xl border border-border bg-card p-6 shadow-soft lg:grid-cols-[0.9fr_1.1fr] lg:p-8">
@@ -140,20 +158,6 @@ function HomePage() {
                 className="h-[320px] w-full border-0 md:h-[380px]"
               />
             </div>
-          </div>
-        </section>
-
-        <section className="shell mt-24">
-          <div className="flex flex-wrap items-end justify-between gap-6">
-            <SectionHeading eyebrow="Featured Products" title="Specified by merchandising teams across Canada" />
-            <Link to="/products" className="text-sm font-semibold text-primary hover:underline">
-              View all products →
-            </Link>
-          </div>
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {featuredProducts.map((p) => (
-              <ProductCard key={p.slug} product={p} />
-            ))}
           </div>
         </section>
 
