@@ -1,11 +1,33 @@
-import { useId, useState, type KeyboardEvent } from "react";
+import { useId, useState, type KeyboardEvent, type PointerEvent } from "react";
 import type { Product } from "@/lib/catalog";
 
 const tabs = ["Specifications", "Features", "Applications"] as const;
 
 export function ProductInformation({ product }: { product: Product }) {
   const [active, setActive] = useState(0);
+  const [hoveredRow, setHoveredRow] = useState<number | null>(null);
+  const [pressedRow, setPressedRow] = useState<number | null>(null);
   const id = useId();
+
+  function rowInteraction(row: number, layout: string) {
+    return {
+      onPointerEnter: (event: PointerEvent<HTMLElement>) => {
+        if (event.pointerType === "mouse" || event.pointerType === "pen") setHoveredRow(row);
+      },
+      onPointerDown: (event: PointerEvent<HTMLElement>) => {
+        if (event.pointerType === "touch") setPressedRow(row);
+      },
+      onPointerUp: () => setPressedRow(null),
+      onPointerCancel: () => setPressedRow(null),
+      onPointerLeave: () => {
+        setHoveredRow(null);
+        setPressedRow(null);
+      },
+      className: `${layout} rounded-lg px-3 py-3 text-sm transition-colors ${
+        hoveredRow === row || pressedRow === row ? "bg-accent" : "bg-white"
+      }`,
+    };
+  }
 
   function handleKeyDown(event: KeyboardEvent<HTMLButtonElement>) {
     let next: number;
@@ -35,8 +57,8 @@ export function ProductInformation({ product }: { product: Product }) {
             tabIndex={active === index ? 0 : -1}
             onClick={() => setActive(index)}
             onKeyDown={handleKeyDown}
-            className={`rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
-              active === index ? "bg-accent text-primary" : "text-muted-foreground hover:bg-surface"
+            className={`rounded-lg border-b-2 px-4 py-2 text-sm font-semibold transition-colors hover:bg-accent active:bg-accent ${
+              active === index ? "border-primary text-primary" : "border-transparent text-muted-foreground"
             }`}
           >
             {tab}
@@ -56,7 +78,7 @@ export function ProductInformation({ product }: { product: Product }) {
           {index === 0 ? (
             <dl className="space-y-2">
               {product.specs.map(([label, value], row) => (
-                <div key={label} className={`flex flex-wrap justify-between gap-3 rounded-lg px-3 py-3 text-sm ${row % 2 === 0 ? "bg-surface" : "bg-white"}`}>
+                <div key={label} {...rowInteraction(row, "flex flex-wrap justify-between gap-3")}>
                   <dt className="text-muted-foreground">{label}</dt>
                   <dd className="font-medium text-foreground">{value}</dd>
                 </div>
@@ -65,7 +87,7 @@ export function ProductInformation({ product }: { product: Product }) {
           ) : (
             <ul className="space-y-2">
               {(index === 1 ? product.features : product.applications).map((value, row) => (
-                <li key={value} className={`rounded-lg px-3 py-3 text-sm text-foreground ${row % 2 === 0 ? "bg-surface" : "bg-white"}`}>
+                <li key={value} {...rowInteraction(row, "text-foreground")}>
                   {value}
                 </li>
               ))}
