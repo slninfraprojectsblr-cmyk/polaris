@@ -1,0 +1,2567 @@
+{
+  "company": {
+    "name": "Polaris Global Store Corp.",
+    "email": "info@polarisglobalstore.com",
+    "phone": "+1 905 691 8491",
+    "address": "2233 Argentia Rd, Suites 302 & 302A, Mississauga, ON L5N 2X7",
+    "hours": "Mon – Fri · 9:00 AM – 5:00 PM EST"
+  },
+  "categories": [
+    {
+      "id": "acrylic-display-risers",
+      "name": "Acrylic Display Risers",
+      "slug": "acrylic-display-risers",
+      "tagline": "Retail merchandising platforms",
+      "description": "Tiered acrylic display solutions for retail counters, boutiques, exhibitions and product presentation programs.",
+      "banner": "https://cdn.shopify.com/s/files/1/0528/5468/5847/files/4-PCS-Acrylic-Risers-Display-Stands-Acrylic-Shelves-U-Shaped-Display-Stands-Table-Collections-Transparent-Pastry-Stands-Festival-Party-Wedding-12-Des_4b095e84-714c-421e-b53e-167282bdc.avif?v=1786474614",
+      "products": [
+        {
+          "id": "ADR001",
+          "name": "Mini Rectangular Risers",
+          "slug": "mini-rectangular-risers",
+          "material": "Clear Acrylic",
+          "type": "Display Riser",
+          "category": "Acrylic Display Risers",
+          "categorySlug": "acrylic-display-risers",
+          "featured": true,
+          "status": "active",
+          "summary": "A compact three-piece acrylic riser set for building cleaner, more layered retail displays with better product visibility.",
+          "description": "Mini Rectangular Risers are designed to add height, structure and balance to retail presentations. Instead of laying merchandise flat, the stepped layout creates stronger focal points and helps shoppers see more of the display at a glance. The set nests neatly for storage and is built for everyday merchandising use.",
+          "gallery": [
+            "/images/prod-adr001-mini-rectangular-risers.png"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "ADR001"
+            ],
+            [
+              "Material",
+              "Clear Acrylic"
+            ],
+            [
+              "Set contents",
+              "3 nested risers"
+            ],
+            [
+              "Small",
+              "1-1/4 in H x 2-3/4 in L x 2 in W"
+            ],
+            [
+              "Medium",
+              "1-3/4 in H x 3-1/4 in L x 2 in W"
+            ],
+            [
+              "Large",
+              "2-1/4 in H x 3-3/4 in L x 2 in W"
+            ],
+            [
+              "Material thickness",
+              "1/8 in clear acrylic"
+            ],
+            [
+              "Storage",
+              "Nested design for compact keeping"
+            ],
+            [
+              "Shipping",
+              "Sold as a set of three"
+            ]
+          ],
+          "applications": [
+            "Cosmetics counters",
+            "Jewelry showcases",
+            "Bakery & deli displays",
+            "Trade show booths",
+            "Museum exhibits",
+            "Window merchandising"
+          ],
+          "features": [
+            "Creates layered product presentation with better shelf visibility",
+            "Made from clear 1/8 in acrylic",
+            "Stackable, nesting profiles for compact storage",
+            "Ideal for retail counters, boutiques and display tables",
+            "Lightweight, clean-lined format for everyday merchandising"
+          ]
+        },
+        {
+          "id": "ADR002",
+          "name": "Small Square Risers",
+          "slug": "small-square-risers",
+          "material": "Clear Acrylic",
+          "type": "Display Riser",
+          "category": "Acrylic Display Risers",
+          "categorySlug": "acrylic-display-risers",
+          "featured": true,
+          "status": "active",
+          "summary": "A three-piece acrylic riser set that adds height, structure and better product visibility to retail displays.",
+          "description": "Small Square Risers are designed to make merchandise look cleaner, more layered and easier to shop. Instead of keeping products flat on the shelf, the stepped format creates focal points at different heights so more items stay visible at once. The set nests neatly when not in use and suits everyday retail presentation work.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0528/5468/5847/files/ChatGPT_Image_Aug_6_2026_12_36_27_AM.png?v=1785956799"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "ADR002"
+            ],
+            [
+              "Material",
+              "Clear Acrylic"
+            ],
+            [
+              "Set contents",
+              "3 nested risers"
+            ],
+            [
+              "Small",
+              "3 in H x 3 in L x 3 in W"
+            ],
+            [
+              "Medium",
+              "4 in H x 4 in L x 4 in W"
+            ],
+            [
+              "Large",
+              "5 in H x 5 in L x 5 in W"
+            ],
+            [
+              "Material thickness",
+              "1/8 in clear acrylic"
+            ],
+            [
+              "Storage",
+              "Nested style for easy storage"
+            ],
+            [
+              "Shipping",
+              "Sold in a set of three"
+            ]
+          ],
+          "applications": [
+            "Cosmetics counters",
+            "Jewelry showcases",
+            "Bakery & deli displays",
+            "Trade show booths",
+            "Museum exhibits",
+            "Window merchandising"
+          ],
+          "features": [
+            "Adds height variation for more eye-catching displays",
+            "Made from 1/8 in clear acrylic",
+            "Nestable design for compact storage",
+            "Helps customers view more products at once",
+            "Suited to retail counters, boutiques and display tables"
+          ]
+        },
+        {
+          "id": "ADR003",
+          "name": "Medium Rectangular Risers",
+          "slug": "medium-rectangular-risers",
+          "material": "Clear Acrylic",
+          "type": "Display Riser",
+          "category": "Acrylic Display Risers",
+          "categorySlug": "acrylic-display-risers",
+          "featured": true,
+          "status": "active",
+          "summary": "Medium Rectangular Risers engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The Medium Rectangular Risers is a commercial-grade display riser manufactured in clear acrylic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Medium_Rectangular_Risers.jpg?v=1786554315"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "ADR003"
+            ],
+            [
+              "Material",
+              "Clear Acrylic"
+            ],
+            [
+              "Product type",
+              "Display Riser"
+            ],
+            [
+              "Finish",
+              "Optically clear"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Cosmetics counters",
+            "Jewelry showcases",
+            "Bakery & deli displays",
+            "Trade show booths",
+            "Museum exhibits",
+            "Window merchandising"
+          ],
+          "features": [
+            "Optically clear, cast acrylic with polished edges",
+            "Scratch-resistant surface finish",
+            "Stackable, nesting profiles for compact storage",
+            "Custom sizes, thicknesses and colours on request",
+            "Laser-cut precision with no visible seams"
+          ]
+        },
+        {
+          "id": "ADR004",
+          "name": "Large Square Risers",
+          "slug": "large-square-risers",
+          "material": "Clear Acrylic",
+          "type": "Display Riser",
+          "category": "Acrylic Display Risers",
+          "categorySlug": "acrylic-display-risers",
+          "featured": false,
+          "status": "active",
+          "summary": "Large Square Risers engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The Large Square Risers is a commercial-grade display riser manufactured in clear acrylic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Large_Square_Risers.jpg?v=1786554507"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "ADR004"
+            ],
+            [
+              "Material",
+              "Clear Acrylic"
+            ],
+            [
+              "Product type",
+              "Display Riser"
+            ],
+            [
+              "Finish",
+              "Optically clear"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Cosmetics counters",
+            "Jewelry showcases",
+            "Bakery & deli displays",
+            "Trade show booths",
+            "Museum exhibits",
+            "Window merchandising"
+          ],
+          "features": [
+            "Optically clear, cast acrylic with polished edges",
+            "Scratch-resistant surface finish",
+            "Stackable, nesting profiles for compact storage",
+            "Custom sizes, thicknesses and colours on request",
+            "Laser-cut precision with no visible seams"
+          ]
+        },
+        {
+          "id": "ADR005",
+          "name": "2 Step Acrylic Display Riser",
+          "slug": "2-step-acrylic-display-riser",
+          "material": "Clear Acrylic",
+          "type": "Step Display",
+          "category": "Acrylic Display Risers",
+          "categorySlug": "acrylic-display-risers",
+          "featured": false,
+          "status": "active",
+          "summary": "2 Step Acrylic Display Riser engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The 2 Step Acrylic Display Riser is a commercial-grade step display manufactured in clear acrylic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/2_Step_Acrylic_Display_Riser.webp?v=1786554618"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "ADR005"
+            ],
+            [
+              "Material",
+              "Clear Acrylic"
+            ],
+            [
+              "Product type",
+              "Step Display"
+            ],
+            [
+              "Finish",
+              "Optically clear"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Cosmetics counters",
+            "Jewelry showcases",
+            "Bakery & deli displays",
+            "Trade show booths",
+            "Museum exhibits",
+            "Window merchandising"
+          ],
+          "features": [
+            "Optically clear, cast acrylic with polished edges",
+            "Scratch-resistant surface finish",
+            "Stackable, nesting profiles for compact storage",
+            "Custom sizes, thicknesses and colours on request",
+            "Laser-cut precision with no visible seams"
+          ]
+        },
+        {
+          "id": "ADR006",
+          "name": "3 Step Acrylic Display Riser",
+          "slug": "3-step-acrylic-display-riser",
+          "material": "Clear Acrylic",
+          "type": "Step Display",
+          "category": "Acrylic Display Risers",
+          "categorySlug": "acrylic-display-risers",
+          "featured": false,
+          "status": "active",
+          "summary": "3 Step Acrylic Display Riser engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The 3 Step Acrylic Display Riser is a commercial-grade step display manufactured in clear acrylic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/3-step-acrylic-display-riser.jpg?v=1786554721"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "ADR006"
+            ],
+            [
+              "Material",
+              "Clear Acrylic"
+            ],
+            [
+              "Product type",
+              "Step Display"
+            ],
+            [
+              "Finish",
+              "Optically clear"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Cosmetics counters",
+            "Jewelry showcases",
+            "Bakery & deli displays",
+            "Trade show booths",
+            "Museum exhibits",
+            "Window merchandising"
+          ],
+          "features": [
+            "Optically clear, cast acrylic with polished edges",
+            "Scratch-resistant surface finish",
+            "Stackable, nesting profiles for compact storage",
+            "Custom sizes, thicknesses and colours on request",
+            "Laser-cut precision with no visible seams"
+          ]
+        },
+        {
+          "id": "ADR007",
+          "name": "Clear Acrylic Riser Set",
+          "slug": "clear-acrylic-riser-set",
+          "material": "Clear Acrylic",
+          "type": "Display Riser Set",
+          "category": "Acrylic Display Risers",
+          "categorySlug": "acrylic-display-risers",
+          "featured": false,
+          "status": "active",
+          "summary": "Clear Acrylic Riser Set engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The Clear Acrylic Riser Set is a commercial-grade display riser set manufactured in clear acrylic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Clear_Acrylic_Riser_Set.webp?v=1786554808"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "ADR007"
+            ],
+            [
+              "Material",
+              "Clear Acrylic"
+            ],
+            [
+              "Product type",
+              "Display Riser Set"
+            ],
+            [
+              "Finish",
+              "Optically clear"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Cosmetics counters",
+            "Jewelry showcases",
+            "Bakery & deli displays",
+            "Trade show booths",
+            "Museum exhibits",
+            "Window merchandising"
+          ],
+          "features": [
+            "Optically clear, cast acrylic with polished edges",
+            "Scratch-resistant surface finish",
+            "Stackable, nesting profiles for compact storage",
+            "Custom sizes, thicknesses and colours on request",
+            "Laser-cut precision with no visible seams"
+          ]
+        },
+        {
+          "id": "ADR008",
+          "name": "Black Acrylic Riser Set",
+          "slug": "black-acrylic-riser-set",
+          "material": "Black Acrylic",
+          "type": "Display Riser Set",
+          "category": "Acrylic Display Risers",
+          "categorySlug": "acrylic-display-risers",
+          "featured": false,
+          "status": "active",
+          "summary": "Black Acrylic Riser Set engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The Black Acrylic Riser Set is a commercial-grade display riser set manufactured in black acrylic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Black_Acrylic_Riser_Set.jpg?v=1786554856"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "ADR008"
+            ],
+            [
+              "Material",
+              "Black Acrylic"
+            ],
+            [
+              "Product type",
+              "Display Riser Set"
+            ],
+            [
+              "Finish",
+              "Gloss black"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Cosmetics counters",
+            "Jewelry showcases",
+            "Bakery & deli displays",
+            "Trade show booths",
+            "Museum exhibits",
+            "Window merchandising"
+          ],
+          "features": [
+            "Optically clear, cast acrylic with polished edges",
+            "Scratch-resistant surface finish",
+            "Stackable, nesting profiles for compact storage",
+            "Custom sizes, thicknesses and colours on request",
+            "Laser-cut precision with no visible seams"
+          ]
+        },
+        {
+          "id": "ADR009",
+          "name": "Plastic Shelf Risers",
+          "slug": "plastic-shelf-risers",
+          "material": "Plastic",
+          "type": "Shelf Riser",
+          "category": "Acrylic Display Risers",
+          "categorySlug": "acrylic-display-risers",
+          "featured": false,
+          "status": "active",
+          "summary": "Plastic Shelf Risers engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The Plastic Shelf Risers is a commercial-grade shelf riser manufactured in plastic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Plastic_Shelf_Risers.webp?v=1786554962"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "ADR009"
+            ],
+            [
+              "Material",
+              "Plastic"
+            ],
+            [
+              "Product type",
+              "Shelf Riser"
+            ],
+            [
+              "Finish",
+              "Matte white / natural"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Cosmetics counters",
+            "Jewelry showcases",
+            "Bakery & deli displays",
+            "Trade show booths",
+            "Museum exhibits",
+            "Window merchandising"
+          ],
+          "features": [
+            "Optically clear, cast acrylic with polished edges",
+            "Scratch-resistant surface finish",
+            "Stackable, nesting profiles for compact storage",
+            "Custom sizes, thicknesses and colours on request",
+            "Laser-cut precision with no visible seams"
+          ]
+        },
+        {
+          "id": "ADR010",
+          "name": "Plastic Risers",
+          "slug": "plastic-risers",
+          "material": "Plastic",
+          "type": "Display Riser",
+          "category": "Acrylic Display Risers",
+          "categorySlug": "acrylic-display-risers",
+          "featured": false,
+          "status": "active",
+          "summary": "Plastic Risers engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The Plastic Risers is a commercial-grade display riser manufactured in plastic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Plastic_Risers.webp?v=1786555413"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "ADR010"
+            ],
+            [
+              "Material",
+              "Plastic"
+            ],
+            [
+              "Product type",
+              "Display Riser"
+            ],
+            [
+              "Finish",
+              "Matte white / natural"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Cosmetics counters",
+            "Jewelry showcases",
+            "Bakery & deli displays",
+            "Trade show booths",
+            "Museum exhibits",
+            "Window merchandising"
+          ],
+          "features": [
+            "Optically clear, cast acrylic with polished edges",
+            "Scratch-resistant surface finish",
+            "Stackable, nesting profiles for compact storage",
+            "Custom sizes, thicknesses and colours on request",
+            "Laser-cut precision with no visible seams"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retail-display-accessories",
+      "name": "Push Pins & Clips",
+      "slug": "retail-display-accessories",
+      "tagline": "Fixture hardware and display support",
+      "description": "Point-of-purchase hardware, snap pins and display accessories for commercial merchandising programs.",
+      "banner": "https://cdn.shopify.com/s/files/1/0528/5468/5847/files/ChatGPT_Image_Aug_12_2026_12_32_20_AM.png?v=1786474955",
+      "products": [
+        {
+          "id": "RDA001",
+          "name": "Plastic Rivet Push Snap Pin",
+          "slug": "plastic-push-rivet-snap-pin",
+          "material": "PVC",
+          "type": "Display Fastener",
+          "category": "Push Pins & Clips",
+          "categorySlug": "retail-display-accessories",
+          "featured": true,
+          "status": "active",
+          "summary": "A PVC push snap pin for retail fixture assembly, built for quick fastening, multiple specs and custom program use.",
+          "description": "Plastic Rivet Push Snap Pin is designed for retail display assemblies that need a fast, dependable fastening point. The snap-fit format works well in supermarkets, stores and shop fixtures, with multiple specification options and moulded production support for OEM or ODM programs.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0528/5468/5847/files/ChatGPT_Image_Aug_6_2026_12_47_28_AM.png?v=1785957460"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "RDA001"
+            ],
+            [
+              "Other product type",
+              "PVC Waterstop"
+            ],
+            [
+              "Color",
+              "Semi-transparent"
+            ],
+            [
+              "Processing service",
+              "Moulding"
+            ],
+            [
+              "Model number",
+              "DIS"
+            ],
+            [
+              "MOQ",
+              "10,000 pieces"
+            ],
+            [
+              "Usage",
+              "Supermarket, stores and shop fixtures"
+            ],
+            [
+              "Packaging",
+              "Single item, 5 x 5 x 5 cm"
+            ],
+            [
+              "Gross weight",
+              "0.07 kg"
+            ]
+          ],
+          "applications": [
+            "POP display assembly",
+            "Shelf signage and talkers",
+            "Acrylic panel mounting",
+            "Glass and window fixtures",
+            "Cardboard display builds",
+            "Planogram fixtures"
+          ],
+          "features": [
+            "Snap-fit fastening for quick installation",
+            "Suitable for retail fixture and display use",
+            "Semi-transparent finish for a cleaner look",
+            "OEM and ODM friendly for custom programs",
+            "Multiple specification options available"
+          ]
+        },
+        {
+          "id": "RDA002",
+          "name": "Plastic Push Pins",
+          "slug": "plastic-push-pins",
+          "material": "Plastic",
+          "type": "Retail Push Pin",
+          "category": "Push Pins & Clips",
+          "categorySlug": "retail-display-accessories",
+          "featured": true,
+          "status": "active",
+          "summary": "Plastic Push Pins engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The Plastic Push Pins is a commercial-grade retail push pin manufactured in plastic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Plastic_Push_Pins.jpg?v=1786555849"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "RDA002"
+            ],
+            [
+              "Material",
+              "Plastic"
+            ],
+            [
+              "Product type",
+              "Retail Push Pin"
+            ],
+            [
+              "Finish",
+              "Matte white / natural"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "POP display assembly",
+            "Shelf signage and talkers",
+            "Acrylic panel mounting",
+            "Glass and window fixtures",
+            "Cardboard display builds",
+            "Planogram fixtures"
+          ],
+          "features": [
+            "High-impact polymer resists cracking and fatigue",
+            "Tool-free push-fit installation",
+            "Consistent hole tolerances for automated assembly",
+            "Available in black, white and natural",
+            "Bulk packed for high-volume programs"
+          ]
+        },
+        {
+          "id": "RDA003",
+          "name": "Plastic Screw Rivet Fastener",
+          "slug": "plastic-screw-rivet-fastener",
+          "material": "Plastic",
+          "type": "Fastener",
+          "category": "Push Pins & Clips",
+          "categorySlug": "retail-display-accessories",
+          "featured": true,
+          "status": "active",
+          "summary": "Plastic Screw Rivet Fastener engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The Plastic Screw Rivet Fastener is a commercial-grade fastener manufactured in plastic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Plastic_Screw_Rivet_Fastener.jpg?v=1786555955"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "RDA003"
+            ],
+            [
+              "Material",
+              "Plastic"
+            ],
+            [
+              "Product type",
+              "Fastener"
+            ],
+            [
+              "Finish",
+              "Matte white / natural"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "POP display assembly",
+            "Shelf signage and talkers",
+            "Acrylic panel mounting",
+            "Glass and window fixtures",
+            "Cardboard display builds",
+            "Planogram fixtures"
+          ],
+          "features": [
+            "High-impact polymer resists cracking and fatigue",
+            "Tool-free push-fit installation",
+            "Consistent hole tolerances for automated assembly",
+            "Available in black, white and natural",
+            "Bulk packed for high-volume programs"
+          ]
+        },
+        {
+          "id": "RDA004",
+          "name": "Display Suction Cups with Screw Pin",
+          "slug": "display-suction-cups",
+          "material": "PVC",
+          "type": "Suction Cup",
+          "category": "Push Pins & Clips",
+          "categorySlug": "retail-display-accessories",
+          "featured": false,
+          "status": "active",
+          "summary": "Display Suction Cups with Screw Pin engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The Display Suction Cups with Screw Pin is a commercial-grade suction cup manufactured in pvc for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Display_Suction_Cups_with_Screw_Pin.jpg?v=1786556048"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "RDA004"
+            ],
+            [
+              "Material",
+              "PVC"
+            ],
+            [
+              "Product type",
+              "Suction Cup"
+            ],
+            [
+              "Finish",
+              "Matte white / natural"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "POP display assembly",
+            "Shelf signage and talkers",
+            "Acrylic panel mounting",
+            "Glass and window fixtures",
+            "Cardboard display builds",
+            "Planogram fixtures"
+          ],
+          "features": [
+            "High-impact polymer resists cracking and fatigue",
+            "Tool-free push-fit installation",
+            "Consistent hole tolerances for automated assembly",
+            "Available in black, white and natural",
+            "Bulk packed for high-volume programs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spiral-spring-pushers",
+      "name": "Spiral Spring Pushers",
+      "slug": "spiral-spring-pushers",
+      "tagline": "Shelf management systems",
+      "description": "Spiral spring pusher systems that keep retail shelves organized, faced and easy to restock.",
+      "banner": "https://cdn.shopify.com/s/files/1/0528/5468/5847/files/61IRP8IDcIL.jpg?v=1786475111",
+      "products": [
+        {
+          "id": "SSP001",
+          "name": "Flat Spiral Spring Shelf Pusher",
+          "slug": "flat-spiral-spring-shelf-pusher",
+          "material": "PVC + ABS + PS",
+          "type": "Shelf Pusher",
+          "category": "Spiral Spring Pushers",
+          "categorySlug": "spiral-spring-pushers",
+          "featured": true,
+          "status": "active",
+          "summary": "A compact shelf pusher system built for facings that stay organized, visible and easy to restock.",
+          "description": "Flat Spiral Spring Shelf Pusher is designed for retail shelf organization where product facings need to stay neat and accessible. The system supports multiple length and width options, with different strength levels to suit a range of merchandising setups. It is supplied in practical carton quantities for store programs and OEM use.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0528/5468/5847/files/61IRP8IDcIL.jpg?v=1786475111"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "SSP001"
+            ],
+            [
+              "Material",
+              "PVC + ABS + PS"
+            ],
+            [
+              "Length",
+              "185-510 mm"
+            ],
+            [
+              "Width",
+              "14, 18, 20, 25, 30, 34, 50 mm"
+            ],
+            [
+              "Strength",
+              "3N, 6N, 9N"
+            ],
+            [
+              "Color",
+              "Grey, clear, customized colors"
+            ],
+            [
+              "Packing",
+              "75 pcs / carton"
+            ],
+            [
+              "Carton size",
+              "355 x 515 x 435 mm"
+            ],
+            [
+              "Payment",
+              "100% TT"
+            ]
+          ],
+          "applications": [
+            "Supermarket beverage aisles",
+            "Convenience store coolers",
+            "Pharmacy shelving",
+            "Tobacco and vape fixtures",
+            "Cosmetics gondolas",
+            "Pet food merchandising"
+          ],
+          "features": [
+            "Keeps shelf facings organized and fronted",
+            "Available in multiple widths and strength options",
+            "Supports store, supermarket and shop applications",
+            "Supplied in carton packs for easier handling",
+            "OEM and custom spec friendly"
+          ]
+        },
+        {
+          "id": "SSP002",
+          "name": "Spring Loaded Shelf Pusher",
+          "slug": "spring-loaded-shelf-pusher",
+          "material": "Plastic",
+          "type": "Shelf Pusher",
+          "category": "Spiral Spring Pushers",
+          "categorySlug": "spiral-spring-pushers",
+          "featured": true,
+          "status": "active",
+          "summary": "Spring Loaded Shelf Pusher engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The Spring Loaded Shelf Pusher is a commercial-grade shelf pusher manufactured in plastic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Spring_Loaded_Shelf_Pusher.jpg?v=1786556301"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "SSP002"
+            ],
+            [
+              "Material",
+              "Plastic"
+            ],
+            [
+              "Product type",
+              "Shelf Pusher"
+            ],
+            [
+              "Finish",
+              "Matte white / natural"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Supermarket beverage aisles",
+            "Convenience store coolers",
+            "Pharmacy shelving",
+            "Tobacco and vape fixtures",
+            "Cosmetics gondolas",
+            "Pet food merchandising"
+          ],
+          "features": [
+            "Constant-force spiral spring keeps facings full",
+            "Low-friction track for smooth product glide",
+            "Adjustable lane widths and depths",
+            "Snap-in mounting on standard shelving",
+            "Rated for 100,000+ cycles"
+          ]
+        },
+        {
+          "id": "SSP003",
+          "name": "Smart Shelf Pusher System",
+          "slug": "smart-shelf-pusher-system",
+          "material": "Plastic",
+          "type": "Shelf Management",
+          "category": "Spiral Spring Pushers",
+          "categorySlug": "spiral-spring-pushers",
+          "featured": true,
+          "status": "active",
+          "summary": "Smart Shelf Pusher System engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The Smart Shelf Pusher System is a commercial-grade shelf management manufactured in plastic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Smart_Shelf_Pusher_System.webp?v=1786556506"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "SSP003"
+            ],
+            [
+              "Material",
+              "Plastic"
+            ],
+            [
+              "Product type",
+              "Shelf Management"
+            ],
+            [
+              "Finish",
+              "Matte white / natural"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Supermarket beverage aisles",
+            "Convenience store coolers",
+            "Pharmacy shelving",
+            "Tobacco and vape fixtures",
+            "Cosmetics gondolas",
+            "Pet food merchandising"
+          ],
+          "features": [
+            "Constant-force spiral spring keeps facings full",
+            "Low-friction track for smooth product glide",
+            "Adjustable lane widths and depths",
+            "Snap-in mounting on standard shelving",
+            "Rated for 100,000+ cycles"
+          ]
+        },
+        {
+          "id": "SSP004",
+          "name": "Bottle Shelf Pusher",
+          "slug": "bottle-shelf-pusher",
+          "material": "Plastic",
+          "type": "Bottle Display",
+          "category": "Spiral Spring Pushers",
+          "categorySlug": "spiral-spring-pushers",
+          "featured": false,
+          "status": "active",
+          "summary": "Bottle Shelf Pusher engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The Bottle Shelf Pusher is a commercial-grade bottle display manufactured in plastic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Bottle_Shelf_Pusher.png?v=1786556728"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "SSP004"
+            ],
+            [
+              "Material",
+              "Plastic"
+            ],
+            [
+              "Product type",
+              "Bottle Display"
+            ],
+            [
+              "Finish",
+              "Matte white / natural"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Supermarket beverage aisles",
+            "Convenience store coolers",
+            "Pharmacy shelving",
+            "Tobacco and vape fixtures",
+            "Cosmetics gondolas",
+            "Pet food merchandising"
+          ],
+          "features": [
+            "Constant-force spiral spring keeps facings full",
+            "Low-friction track for smooth product glide",
+            "Adjustable lane widths and depths",
+            "Snap-in mounting on standard shelving",
+            "Rated for 100,000+ cycles"
+          ]
+        },
+        {
+          "id": "SSP005",
+          "name": "Beverage Shelf Pusher",
+          "slug": "beverage-shelf-pusher",
+          "material": "Plastic",
+          "type": "Beverage Display",
+          "category": "Spiral Spring Pushers",
+          "categorySlug": "spiral-spring-pushers",
+          "featured": false,
+          "status": "active",
+          "summary": "Beverage Shelf Pusher engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The Beverage Shelf Pusher is a commercial-grade beverage display manufactured in plastic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Beverage_Shelf_Pusher.avif?v=1786556817"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "SSP005"
+            ],
+            [
+              "Material",
+              "Plastic"
+            ],
+            [
+              "Product type",
+              "Beverage Display"
+            ],
+            [
+              "Finish",
+              "Matte white / natural"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Supermarket beverage aisles",
+            "Convenience store coolers",
+            "Pharmacy shelving",
+            "Tobacco and vape fixtures",
+            "Cosmetics gondolas",
+            "Pet food merchandising"
+          ],
+          "features": [
+            "Constant-force spiral spring keeps facings full",
+            "Low-friction track for smooth product glide",
+            "Adjustable lane widths and depths",
+            "Snap-in mounting on standard shelving",
+            "Rated for 100,000+ cycles"
+          ]
+        },
+        {
+          "id": "SSP006",
+          "name": "Supermarket Shelf Divider Pusher",
+          "slug": "supermarket-shelf-divider-pusher",
+          "material": "Plastic",
+          "type": "Shelf Divider",
+          "category": "Spiral Spring Pushers",
+          "categorySlug": "spiral-spring-pushers",
+          "featured": false,
+          "status": "active",
+          "summary": "Supermarket Shelf Divider Pusher engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The Supermarket Shelf Divider Pusher is a commercial-grade shelf divider manufactured in plastic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Supermarket_Shelf_Divider_Pusher.jpg?v=1786556935"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "SSP006"
+            ],
+            [
+              "Material",
+              "Plastic"
+            ],
+            [
+              "Product type",
+              "Shelf Divider"
+            ],
+            [
+              "Finish",
+              "Matte white / natural"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Supermarket beverage aisles",
+            "Convenience store coolers",
+            "Pharmacy shelving",
+            "Tobacco and vape fixtures",
+            "Cosmetics gondolas",
+            "Pet food merchandising"
+          ],
+          "features": [
+            "Constant-force spiral spring keeps facings full",
+            "Low-friction track for smooth product glide",
+            "Adjustable lane widths and depths",
+            "Snap-in mounting on standard shelving",
+            "Rated for 100,000+ cycles"
+          ]
+        },
+        {
+          "id": "SSP007",
+          "name": "POP Shelf Pusher",
+          "slug": "pop-shelf-pusher",
+          "material": "Plastic",
+          "type": "POP Display",
+          "category": "Spiral Spring Pushers",
+          "categorySlug": "spiral-spring-pushers",
+          "featured": false,
+          "status": "active",
+          "summary": "POP Shelf Pusher engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The POP Shelf Pusher is a commercial-grade pop display manufactured in plastic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/POP_Shelf_Pusher.webp?v=1786557233"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "SSP007"
+            ],
+            [
+              "Material",
+              "Plastic"
+            ],
+            [
+              "Product type",
+              "POP Display"
+            ],
+            [
+              "Finish",
+              "Matte white / natural"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Supermarket beverage aisles",
+            "Convenience store coolers",
+            "Pharmacy shelving",
+            "Tobacco and vape fixtures",
+            "Cosmetics gondolas",
+            "Pet food merchandising"
+          ],
+          "features": [
+            "Constant-force spiral spring keeps facings full",
+            "Low-friction track for smooth product glide",
+            "Adjustable lane widths and depths",
+            "Snap-in mounting on standard shelving",
+            "Rated for 100,000+ cycles"
+          ]
+        },
+        {
+          "id": "SSP008",
+          "name": "Retail Shelf Management System",
+          "slug": "retail-shelf-management-system",
+          "material": "Plastic",
+          "type": "Shelf System",
+          "category": "Spiral Spring Pushers",
+          "categorySlug": "spiral-spring-pushers",
+          "featured": false,
+          "status": "active",
+          "summary": "Retail Shelf Management System engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The Retail Shelf Management System is a commercial-grade shelf system manufactured in plastic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Retail_Shelf_Management_System.png?v=1786557530"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "SSP008"
+            ],
+            [
+              "Material",
+              "Plastic"
+            ],
+            [
+              "Product type",
+              "Shelf System"
+            ],
+            [
+              "Finish",
+              "Matte white / natural"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Supermarket beverage aisles",
+            "Convenience store coolers",
+            "Pharmacy shelving",
+            "Tobacco and vape fixtures",
+            "Cosmetics gondolas",
+            "Pet food merchandising"
+          ],
+          "features": [
+            "Constant-force spiral spring keeps facings full",
+            "Low-friction track for smooth product glide",
+            "Adjustable lane widths and depths",
+            "Snap-in mounting on standard shelving",
+            "Rated for 100,000+ cycles"
+          ]
+        },
+        {
+          "id": "SSP009",
+          "name": "Shelf Organizer Pusher",
+          "slug": "shelf-organizer-pusher",
+          "material": "Plastic",
+          "type": "Organizer",
+          "category": "Spiral Spring Pushers",
+          "categorySlug": "spiral-spring-pushers",
+          "featured": false,
+          "status": "active",
+          "summary": "Shelf Organizer Pusher engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The Shelf Organizer Pusher is a commercial-grade organizer manufactured in plastic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Shelf_Organizer_Pusher.webp?v=1786557833"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "SSP009"
+            ],
+            [
+              "Material",
+              "Plastic"
+            ],
+            [
+              "Product type",
+              "Organizer"
+            ],
+            [
+              "Finish",
+              "Matte white / natural"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Supermarket beverage aisles",
+            "Convenience store coolers",
+            "Pharmacy shelving",
+            "Tobacco and vape fixtures",
+            "Cosmetics gondolas",
+            "Pet food merchandising"
+          ],
+          "features": [
+            "Constant-force spiral spring keeps facings full",
+            "Low-friction track for smooth product glide",
+            "Adjustable lane widths and depths",
+            "Snap-in mounting on standard shelving",
+            "Rated for 100,000+ cycles"
+          ]
+        },
+        {
+          "id": "SSP010",
+          "name": "Bottle Display Pusher",
+          "slug": "bottle-display-pusher",
+          "material": "Plastic",
+          "type": "Bottle Organizer",
+          "category": "Spiral Spring Pushers",
+          "categorySlug": "spiral-spring-pushers",
+          "featured": false,
+          "status": "active",
+          "summary": "Bottle Display Pusher engineered for professional retail merchandising — supplied across Canada and exported worldwide by Polaris Global Store Corp.",
+          "description": "The Bottle Display Pusher is a commercial-grade bottle organizer manufactured in plastic for demanding retail environments. Polaris supplies it in standard sizes from stock and in fully custom dimensions for OEM display programs, with consistent tolerances batch after batch.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Bottle_Display_Pusher.png?v=1786558244"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "SSP010"
+            ],
+            [
+              "Material",
+              "Plastic"
+            ],
+            [
+              "Product type",
+              "Bottle Organizer"
+            ],
+            [
+              "Finish",
+              "Matte white / natural"
+            ],
+            [
+              "Sizing",
+              "Standard stock sizes + custom OEM sizing"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Supermarket beverage aisles",
+            "Convenience store coolers",
+            "Pharmacy shelving",
+            "Tobacco and vape fixtures",
+            "Cosmetics gondolas",
+            "Pet food merchandising"
+          ],
+          "features": [
+            "Constant-force spiral spring keeps facings full",
+            "Low-friction track for smooth product glide",
+            "Adjustable lane widths and depths",
+            "Snap-in mounting on standard shelving",
+            "Rated for 100,000+ cycles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garment-racks-display-stands",
+      "name": "Garment Racks & Display Stands",
+      "slug": "garment-racks-display-stands",
+      "tagline": "Chrome retail racks and floor signage",
+      "description": "Commercial garment racks, revolving display racks and retail sign stands for stores, supermarkets and exhibitions.",
+      "banner": "https://cdn.shopify.com/s/files/1/0528/5468/5847/files/71bpfGtridL.jpg?v=1786475212",
+      "products": [
+        {
+          "id": "GR001",
+          "name": "Single Tier Revolving Belt Rack",
+          "slug": "single-tier-revolving-belt-rack",
+          "material": "Chrome Steel",
+          "type": "Revolving Display Rack",
+          "category": "Garment Racks & Display Stands",
+          "categorySlug": "garment-racks-display-stands",
+          "featured": false,
+          "status": "active",
+          "summary": "Single Tier Revolving Belt Rack designed for compact retail merchandising and high-visibility floor display programs.",
+          "description": "A commercial chrome steel revolving rack built for belts, accessories and lightweight packaged goods in store environments. The form is suitable for checkout zones, aisle end caps and promotional display stations.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0528/5468/5847/files/ChatGPT_Image_Aug_6_2026_01_06_54_AM.png?v=1785958646"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "GR001"
+            ],
+            [
+              "Material",
+              "Chrome Steel"
+            ],
+            [
+              "Product type",
+              "Revolving Display Rack"
+            ],
+            [
+              "Finish",
+              "Polished chrome"
+            ],
+            [
+              "Sizing",
+              "Standard floor display format"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Apparel and accessory aisles",
+            "Gift and souvenir stores",
+            "Checkout and impulse displays",
+            "Promotional floor merchandising"
+          ],
+          "features": [
+            "Chrome steel construction",
+            "Rotating display access",
+            "Compact merchandising footprint",
+            "Retail-ready floor presence"
+          ]
+        },
+        {
+          "id": "GR002",
+          "name": "Double Tier Revolving Belt Rack",
+          "slug": "double-tier-revolving-belt-rack",
+          "material": "Chrome Steel",
+          "type": "Revolving Display Rack",
+          "category": "Garment Racks & Display Stands",
+          "categorySlug": "garment-racks-display-stands",
+          "featured": false,
+          "status": "active",
+          "summary": "Double Tier Revolving Belt Rack for a larger merchandising presentation with improved product access.",
+          "description": "A heavier-duty chrome steel revolving rack that supports two display tiers for belts, accessories and packaged merchandise. Designed for retailers that want more capacity without expanding the floor footprint.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Double_Tier_Revolving_Belt_Rack.jpg?v=1786558407"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "GR002"
+            ],
+            [
+              "Material",
+              "Chrome Steel"
+            ],
+            [
+              "Product type",
+              "Revolving Display Rack"
+            ],
+            [
+              "Finish",
+              "Polished chrome"
+            ],
+            [
+              "Sizing",
+              "Double tier format"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Accessory merchandising",
+            "Department store floor programs",
+            "Promotional display bays",
+            "Seasonal retail rollouts"
+          ],
+          "features": [
+            "Two-tier merchandising capacity",
+            "Chrome steel construction",
+            "High product visibility",
+            "Built for repeat retail use"
+          ]
+        },
+        {
+          "id": "GR003",
+          "name": "Collapsible Garment Rack",
+          "slug": "collapsible-garment-rack",
+          "material": "Chrome Steel",
+          "type": "Garment Rack",
+          "category": "Garment Racks & Display Stands",
+          "categorySlug": "garment-racks-display-stands",
+          "featured": false,
+          "status": "active",
+          "summary": "Collapsible Garment Rack for flexible floor merchandising and temporary retail setups.",
+          "description": "A practical chrome steel garment rack designed for stock rotation, backroom handling and temporary product presentations. The collapsible format supports easier transport, storage and seasonal deployment.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Collapsible_Garment_Rack.webp?v=1786558554"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "GR003"
+            ],
+            [
+              "Material",
+              "Chrome Steel"
+            ],
+            [
+              "Product type",
+              "Garment Rack"
+            ],
+            [
+              "Finish",
+              "Polished chrome"
+            ],
+            [
+              "Sizing",
+              "Collapsible floor rack"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Apparel retail",
+            "Temporary pop-up stores",
+            "Backroom staging",
+            "Seasonal merchandising"
+          ],
+          "features": [
+            "Collapsible frame",
+            "Chrome steel construction",
+            "Easy storage and transport",
+            "Retail display flexibility"
+          ]
+        },
+        {
+          "id": "GR004",
+          "name": "Single Hangrail Rolling Rack",
+          "slug": "single-hangrail-rolling-rack",
+          "material": "Chrome Steel",
+          "type": "Rolling Garment Rack",
+          "category": "Garment Racks & Display Stands",
+          "categorySlug": "garment-racks-display-stands",
+          "featured": false,
+          "status": "active",
+          "summary": "Single Hangrail Rolling Rack for mobile merchandising and easy in-store repositioning.",
+          "description": "A chrome steel rolling garment rack with a single hangrail for store operations that require fast movement between stock room and sales floor. Suitable for apparel, event merchandising and presentation staging.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Single_Hangrail_Rolling_Rack.jpg?v=1786558608"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "GR004"
+            ],
+            [
+              "Material",
+              "Chrome Steel"
+            ],
+            [
+              "Product type",
+              "Rolling Garment Rack"
+            ],
+            [
+              "Finish",
+              "Polished chrome"
+            ],
+            [
+              "Sizing",
+              "Single hangrail format"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Apparel merchandising",
+            "Warehouse to floor transfers",
+            "Trunk shows and events",
+            "Temporary display runs"
+          ],
+          "features": [
+            "Rolling mobility",
+            "Single hangrail capacity",
+            "Chrome steel frame",
+            "Practical store handling"
+          ]
+        },
+        {
+          "id": "GR005",
+          "name": "Round Base Sign Stand",
+          "slug": "round-base-sign-stand",
+          "material": "Chrome Steel",
+          "type": "Sign Stand",
+          "category": "Garment Racks & Display Stands",
+          "categorySlug": "garment-racks-display-stands",
+          "featured": false,
+          "status": "active",
+          "summary": "Round Base Sign Stand for floor-level messaging and promotional signage.",
+          "description": "A chrome steel sign stand with a round base, designed to hold retail messaging at eye level in store aisles, entrances and promotional areas. Built for a clean, commercial appearance.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Round_Base_Sign_Stand.png?v=1786558884"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "GR005"
+            ],
+            [
+              "Material",
+              "Chrome Steel"
+            ],
+            [
+              "Product type",
+              "Sign Stand"
+            ],
+            [
+              "Finish",
+              "Polished chrome"
+            ],
+            [
+              "Sizing",
+              "Round base format"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Promotional signage",
+            "Retail entrance messaging",
+            "Aisle callouts",
+            "Event floor graphics"
+          ],
+          "features": [
+            "Stable round base",
+            "Polished chrome finish",
+            "Professional retail presentation",
+            "Easy sign integration"
+          ]
+        },
+        {
+          "id": "GR006",
+          "name": "Dual Upright Sign Stand",
+          "slug": "dual-upright-sign-stand",
+          "material": "Chrome Steel",
+          "type": "Floor Sign Stand",
+          "category": "Garment Racks & Display Stands",
+          "categorySlug": "garment-racks-display-stands",
+          "featured": false,
+          "status": "active",
+          "summary": "Dual Upright Sign Stand for larger promotional panels and better visual stability.",
+          "description": "A chrome steel floor sign stand with dual uprights for a more substantial presentation. Suitable for supermarkets, department stores and promotional floor programs that need a visible, durable sign base.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Dual_Upright_Sign_Stand.jpg?v=1786559015"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "GR006"
+            ],
+            [
+              "Material",
+              "Chrome Steel"
+            ],
+            [
+              "Product type",
+              "Floor Sign Stand"
+            ],
+            [
+              "Finish",
+              "Polished chrome"
+            ],
+            [
+              "Sizing",
+              "Dual upright format"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Large promo graphics",
+            "Directional signage",
+            "Seasonal floor programs",
+            "In-store price communication"
+          ],
+          "features": [
+            "Dual upright support",
+            "Chrome steel construction",
+            "Retail floor stability",
+            "Signage-friendly layout"
+          ]
+        },
+        {
+          "id": "GR007",
+          "name": "Square Upright Sign Stand",
+          "slug": "square-upright-sign-stand",
+          "material": "Chrome Steel",
+          "type": "Retail Sign Stand",
+          "category": "Garment Racks & Display Stands",
+          "categorySlug": "garment-racks-display-stands",
+          "featured": false,
+          "status": "active",
+          "summary": "Square Upright Sign Stand with a clean modern profile for retail floor communication.",
+          "description": "A chrome steel sign stand with a square upright layout that suits modern merchandising programs and branded store messaging. The format is appropriate for entrances, promotional areas and exhibition traffic lanes.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Square_Upright_Sign_Stand.png?v=1786559160"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "GR007"
+            ],
+            [
+              "Material",
+              "Chrome Steel"
+            ],
+            [
+              "Product type",
+              "Retail Sign Stand"
+            ],
+            [
+              "Finish",
+              "Polished chrome"
+            ],
+            [
+              "Sizing",
+              "Square upright format"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Retail signage",
+            "Storewayfinding",
+            "Promotional displays",
+            "Exhibition messaging"
+          ],
+          "features": [
+            "Modern square profile",
+            "Chrome steel construction",
+            "Professional floor presence",
+            "Suitable for retail messaging"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "metal-sign-holders-card-frames",
+      "name": "Metal Sign Holders & Card Frames",
+      "slug": "metal-sign-holders-card-frames",
+      "tagline": "Sign holders and promotional frames",
+      "description": "Metal sign holders, display card frames and promotional signage holders for retail merchandising.",
+      "banner": "https://cdn.shopify.com/s/files/1/0528/5468/5847/files/51kVg-C0YpL.jpg?v=1786475329",
+      "products": [
+        {
+          "id": "MS001",
+          "name": "Rounded Corner Card Frame",
+          "slug": "rounded-corner-card-frame",
+          "material": "Chrome Steel",
+          "type": "Metal Card Frame",
+          "category": "Metal Sign Holders & Card Frames",
+          "categorySlug": "metal-sign-holders-card-frames",
+          "featured": false,
+          "status": "active",
+          "summary": "A rounded-corner card frame for clean shelf messaging, priced inserts and retail sign presentation.",
+          "description": "Rounded Corner Card Frame is designed for retail messaging where a clean finish and reliable stem fit matter. It supports multiple card sizes and fits 1/4 in or 3/8 in stems, making it suitable for shelf labels, promo inserts and point-of-sale communication. The rounded edge profile gives the display a softer, more finished look.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0528/5468/5847/files/ChatGPT_Image_Aug_6_2026_01_11_30_AM.png?v=1785958901"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "MS001"
+            ],
+            [
+              "Model 2206",
+              "5-1/2 in H x 7 in W"
+            ],
+            [
+              "Model 2207",
+              "7 in H x 11 in W"
+            ],
+            [
+              "Model 2208",
+              "11 in H x 14 in W"
+            ],
+            [
+              "Stem fit",
+              "1/4 in or 3/8 in stem"
+            ],
+            [
+              "Corners",
+              "Rounded"
+            ],
+            [
+              "Material",
+              "Chrome steel"
+            ],
+            [
+              "Use",
+              "Card frame for retail merchandising"
+            ]
+          ],
+          "applications": [
+            "Shelf price cards",
+            "Promotional inserts",
+            "Retail messaging",
+            "Point-of-sale communication"
+          ],
+          "features": [
+            "Fits 1/4 in or 3/8 in stems",
+            "Rounded corner presentation",
+            "Supports three common card sizes",
+            "Clean look for retail messaging"
+          ]
+        },
+        {
+          "id": "MS002",
+          "name": "Square Edge Card Frame",
+          "slug": "square-edge-card-frame",
+          "material": "Chrome Steel",
+          "type": "Metal Card Frame",
+          "category": "Metal Sign Holders & Card Frames",
+          "categorySlug": "metal-sign-holders-card-frames",
+          "featured": false,
+          "status": "active",
+          "summary": "Square Edge Card Frame for a more defined, structured sign presentation.",
+          "description": "A chrome steel sign frame designed with square edges for clean retail card presentation. Suitable for product information, shelf labels and branded promotional inserts.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Sqare_Corner_Card_Frame.jpg?v=1786559826"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "MS002"
+            ],
+            [
+              "Material",
+              "Chrome Steel"
+            ],
+            [
+              "Product type",
+              "Metal Card Frame"
+            ],
+            [
+              "Finish",
+              "Polished chrome"
+            ],
+            [
+              "Sizing",
+              "Square edge format"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Retail shelf labels",
+            "Promotional inserts",
+            "Product messaging",
+            "Store communications"
+          ],
+          "features": [
+            "Square edge profile",
+            "Structured visual look",
+            "Chrome steel body",
+            "Retail-ready format"
+          ]
+        },
+        {
+          "id": "MS003",
+          "name": "Tabletop Card Frame Stand",
+          "slug": "tabletop-card-frame-stand",
+          "material": "Chrome Steel",
+          "type": "Counter Display",
+          "category": "Metal Sign Holders & Card Frames",
+          "categorySlug": "metal-sign-holders-card-frames",
+          "featured": false,
+          "status": "active",
+          "summary": "Tabletop Card Frame Stand for counters, demo tables and small promotional zones.",
+          "description": "A chrome steel tabletop stand used to hold a card or printed message on counters and display tables. It is ideal for in-store promotions, demo stations and high-traffic message points.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Tabletop_Card_Frame_Stand.jpg?v=1786559970"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "MS003"
+            ],
+            [
+              "Material",
+              "Chrome Steel"
+            ],
+            [
+              "Product type",
+              "Counter Display"
+            ],
+            [
+              "Finish",
+              "Polished chrome"
+            ],
+            [
+              "Sizing",
+              "Tabletop format"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Point of sale counters",
+            "Demo tables",
+            "Service desks",
+            "Promo stations"
+          ],
+          "features": [
+            "Compact tabletop footprint",
+            "Chrome steel construction",
+            "Simple sign presentation",
+            "Retail counter friendly"
+          ]
+        },
+        {
+          "id": "MS004",
+          "name": "Magnetic Card Frame",
+          "slug": "magnetic-card-frame",
+          "material": "Chrome Steel",
+          "type": "Magnetic Sign Holder",
+          "category": "Metal Sign Holders & Card Frames",
+          "categorySlug": "metal-sign-holders-card-frames",
+          "featured": false,
+          "status": "active",
+          "summary": "Magnetic Card Frame for fast-change retail messaging and price communication.",
+          "description": "A chrome steel magnetic frame that supports quick card changes in retail programs where pricing or promotions are updated regularly. Useful for busy stores and merchandising teams.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Magnetic_Card_Frame.jpg?v=1786560057"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "MS004"
+            ],
+            [
+              "Material",
+              "Chrome Steel"
+            ],
+            [
+              "Product type",
+              "Magnetic Sign Holder"
+            ],
+            [
+              "Finish",
+              "Polished chrome"
+            ],
+            [
+              "Sizing",
+              "Magnetic frame format"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Promotional messaging",
+            "Shelf price changes",
+            "Merchandising updates",
+            "Retail communication"
+          ],
+          "features": [
+            "Fast-change magnetic format",
+            "Chrome steel construction",
+            "Clean messaging display",
+            "Retail operational convenience"
+          ]
+        },
+        {
+          "id": "MS005",
+          "name": "Double Stem Card Frame",
+          "slug": "double-stem-card-frame",
+          "material": "Chrome Steel",
+          "type": "Counter Sign Holder",
+          "category": "Metal Sign Holders & Card Frames",
+          "categorySlug": "metal-sign-holders-card-frames",
+          "featured": false,
+          "status": "active",
+          "summary": "Double Stem Card Frame for added support and a more substantial retail counter display.",
+          "description": "A chrome steel counter sign holder with a double stem layout that improves stability and visual presence. Suitable for premium counters, showcase tables and promotional display points.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Double_Stem_Card_Frame.png?v=1786560333"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "MS005"
+            ],
+            [
+              "Material",
+              "Chrome Steel"
+            ],
+            [
+              "Product type",
+              "Counter Sign Holder"
+            ],
+            [
+              "Finish",
+              "Polished chrome"
+            ],
+            [
+              "Sizing",
+              "Double stem format"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Premium counters",
+            "Showcase messaging",
+            "Promotional tables",
+            "Retail branding"
+          ],
+          "features": [
+            "Dual stem stability",
+            "Chrome steel finish",
+            "Professional counter display",
+            "Built for repeated use"
+          ]
+        },
+        {
+          "id": "MS006",
+          "name": "Stem Mount Card Frame",
+          "slug": "stem-mount-card-frame",
+          "material": "Chrome Steel",
+          "type": "Display Card Holder",
+          "category": "Metal Sign Holders & Card Frames",
+          "categorySlug": "metal-sign-holders-card-frames",
+          "featured": false,
+          "status": "active",
+          "summary": "Stem Mount Card Frame for streamlined product messaging on counters and shelves.",
+          "description": "A chrome steel stem mount card frame built for retail shelving, countertop branding and small-scale promotional signage. It keeps messaging raised and easy to see.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Stem_Mount_Card_Frame.png?v=1786560474"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "MS006"
+            ],
+            [
+              "Material",
+              "Chrome Steel"
+            ],
+            [
+              "Product type",
+              "Display Card Holder"
+            ],
+            [
+              "Finish",
+              "Polished chrome"
+            ],
+            [
+              "Sizing",
+              "Stem mount format"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Counter messaging",
+            "Shelf communication",
+            "Retail promotions",
+            "Small format signage"
+          ],
+          "features": [
+            "Raised stem display",
+            "Chrome steel construction",
+            "Clean retail visibility",
+            "Easy to position"
+          ]
+        },
+        {
+          "id": "MS007",
+          "name": "Magnetic Base Card Holder",
+          "slug": "magnetic-base-card-holder",
+          "material": "Chrome Steel",
+          "type": "Metal Sign Holder",
+          "category": "Metal Sign Holders & Card Frames",
+          "categorySlug": "metal-sign-holders-card-frames",
+          "featured": false,
+          "status": "active",
+          "summary": "Magnetic Base Card Holder for quick repositioning and retail communication flexibility.",
+          "description": "A chrome steel holder with a magnetic base that supports flexible merchandising layouts and easier location changes. Useful for changing store messaging or rotating promotions.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Magnetic_Base_Card_Holder.jpg?v=1786560523"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "MS007"
+            ],
+            [
+              "Material",
+              "Chrome Steel"
+            ],
+            [
+              "Product type",
+              "Metal Sign Holder"
+            ],
+            [
+              "Finish",
+              "Polished chrome"
+            ],
+            [
+              "Sizing",
+              "Magnetic base format"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Flexible signage",
+            "Promotional change-outs",
+            "Counter displays",
+            "Retail messaging"
+          ],
+          "features": [
+            "Magnetic base support",
+            "Chrome steel body",
+            "Easy repositioning",
+            "Retail communication ready"
+          ]
+        },
+        {
+          "id": "MS008",
+          "name": "Felt Base Card Holder",
+          "slug": "felt-base-card-holder",
+          "material": "Chrome Steel",
+          "type": "Counter Card Holder",
+          "category": "Metal Sign Holders & Card Frames",
+          "categorySlug": "metal-sign-holders-card-frames",
+          "featured": false,
+          "status": "active",
+          "summary": "Felt Base Card Holder for counters that need a more finished and surface-friendly sign solution.",
+          "description": "A chrome steel card holder with a felt base for countertop use and a softer contact point on display surfaces. It is suitable for stores that want a clean, professional presentation.",
+          "gallery": [
+            "https://cdn.shopify.com/s/files/1/0992/8572/9596/files/Felt_Base_Card_Holder.png?v=1786560682"
+          ],
+          "specs": [
+            [
+              "Product code",
+              "MS008"
+            ],
+            [
+              "Material",
+              "Chrome Steel"
+            ],
+            [
+              "Product type",
+              "Counter Card Holder"
+            ],
+            [
+              "Finish",
+              "Polished chrome"
+            ],
+            [
+              "Sizing",
+              "Felt base format"
+            ],
+            [
+              "Packaging",
+              "Poly-protected, master carton"
+            ],
+            [
+              "MOQ",
+              "50 pcs stock · 500 pcs custom"
+            ],
+            [
+              "Lead time",
+              "3 – 5 days stock · 12 – 18 days custom"
+            ]
+          ],
+          "applications": [
+            "Countertop signage",
+            "Premium retail displays",
+            "Promotional communication",
+            "Showcase messaging"
+          ],
+          "features": [
+            "Felt base protection",
+            "Chrome steel construction",
+            "Counter-friendly design",
+            "Premium retail presentation"
+          ]
+        }
+      ]
+    }
+  ]
+}
