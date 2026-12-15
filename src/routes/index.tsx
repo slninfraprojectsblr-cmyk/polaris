@@ -37,23 +37,19 @@ function HomePage() {
   const showPortfolioSection = false;
   return (
     <>
-      <section className="sticky top-[117px] z-0 bg-card lg:top-[109px]">
-        <div className="grid grid-cols-1 md:grid-cols-[45%_55%]">
-          <div className="z-10 col-start-1 row-start-1 flex w-[55%] flex-col items-start justify-center py-3 pl-3 pr-1 sm:pl-6 md:w-auto md:py-8 md:pr-8 md:pl-[max(2rem,calc((100vw_-_80rem)/2_+_1.25rem))]">
-            <p className="eyebrow text-[0.625rem] tracking-[0.08em] md:text-[0.6875rem] md:tracking-[0.18em]">
-              OUR GLOBAL RETAIL SUPPLY PARTNER
-            </p>
-            <h1 className="mt-3 text-[clamp(1.125rem,5.6vw,2rem)] font-bold leading-[1.08] text-foreground sm:text-4xl md:mt-5 md:text-3xl xl:text-5xl">
+      <section className="shell py-6 md:py-8">
+        <div className="grid items-center gap-6 md:grid-cols-[45fr_55fr] md:gap-8">
+          <div className="flex flex-col items-start">
+            <p className="eyebrow">OUR GLOBAL RETAIL SUPPLY PARTNER</p>
+            <h1 className="mt-5 text-3xl font-bold text-foreground sm:text-4xl xl:text-5xl">
               <span className="block">Retail fixtures and</span>
               <span className="block">merchandising supplies</span>
             </h1>
-            <p className="mt-3 text-xs text-muted-foreground sm:text-base md:mt-5 lg:text-lg">
-              Built for retail. Delivered globally.
-            </p>
-            <div className="mt-4 flex flex-col items-start gap-2 sm:flex-row sm:flex-wrap md:mt-8 md:gap-3">
+            <p className="mt-5 text-base text-muted-foreground md:text-lg">Built for retail. Delivered globally.</p>
+            <div className="mt-6 flex flex-wrap gap-3 md:mt-8">
               <Link
                 to="/products"
-                className="inline-flex items-center justify-center min-h-11 gap-2 rounded-full bg-primary px-3 py-2 text-xs font-semibold text-primary-foreground transition-colors hover:bg-secondary md:px-6 md:py-3 md:text-sm"
+                className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-secondary"
               >
                 Browse Products
                 <svg
@@ -73,13 +69,13 @@ function HomePage() {
               </Link>
               <Link
                 to="/contact"
-                className="inline-flex min-h-11 items-center justify-center rounded-full border border-border px-3 py-2 text-xs font-semibold text-primary transition-colors hover:bg-accent md:px-6 md:py-3 md:text-sm"
+                className="inline-flex min-h-11 items-center justify-center rounded-full border border-border px-6 py-3 text-sm font-semibold text-primary transition-colors hover:bg-accent"
               >
                 Request a Quote
               </Link>
             </div>
           </div>
-          <picture className="col-start-1 row-start-1 block bg-[#f8f8f8] md:col-start-2">
+          <picture className="block">
             <source
               media="(max-width: 767px)"
               srcSet="/images/single-tier-revolving-belt-rack-mobile.png"
@@ -99,7 +95,7 @@ function HomePage() {
         </div>
       </section>
 
-      <div className="relative z-10 flow-root bg-background">
+      <div className="flow-root">
         <CategoryCarousel categories={categories} />
 
         <section className="shell mt-24">
