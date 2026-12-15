@@ -38,61 +38,51 @@ function HomePage() {
   return (
     <>
       <section className="shell py-6 md:py-8">
-        <div className="grid items-center gap-6 md:grid-cols-[45fr_55fr] md:gap-8">
-          <div className="flex flex-col items-start">
-            <p className="eyebrow">OUR GLOBAL RETAIL SUPPLY PARTNER</p>
-            <h1 className="mt-5 text-3xl font-bold text-foreground sm:text-4xl xl:text-5xl">
-              <span className="block">Retail fixtures and</span>
-              <span className="block">merchandising supplies</span>
-            </h1>
-            <p className="mt-5 text-base text-muted-foreground md:text-lg">Built for retail. Delivered globally.</p>
-            <div className="mt-6 flex flex-wrap gap-3 md:mt-8">
-              <Link
-                to="/products"
-                className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-secondary"
+        <div className="flex flex-col items-start">
+          <p className="eyebrow">OUR GLOBAL RETAIL SUPPLY PARTNER</p>
+          <h1 className="mt-5 text-3xl font-bold text-foreground sm:text-4xl xl:text-5xl">
+            <span className="block">Retail fixtures and</span>
+            <span className="block">merchandising supplies</span>
+          </h1>
+          <p className="mt-5 text-base text-muted-foreground md:text-lg">Built for retail. Delivered globally.</p>
+          <div className="mt-6 flex flex-wrap gap-3 md:mt-8">
+            <Link
+              to="/products"
+              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-secondary"
+            >
+              Browse Products
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="h-4 w-4"
+                aria-hidden="true"
+                focusable="false"
               >
-                Browse Products
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  className="h-4 w-4"
-                  aria-hidden="true"
-                  focusable="false"
-                >
-                  <path d="M5 12h14M13 6l6 6-6 6" />
-                </svg>
-              </Link>
-              <Link
-                to="/contact"
-                className="inline-flex min-h-11 items-center justify-center rounded-full border border-border px-6 py-3 text-sm font-semibold text-primary transition-colors hover:bg-accent"
-              >
-                Request a Quote
-              </Link>
-            </div>
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </Link>
+            <Link
+              to="/contact"
+              className="inline-flex min-h-11 items-center justify-center rounded-full border border-border px-6 py-3 text-sm font-semibold text-primary transition-colors hover:bg-accent"
+            >
+              Request a Quote
+            </Link>
           </div>
-          <picture className="block">
-            <source
-              media="(max-width: 767px)"
-              srcSet="/images/single-tier-revolving-belt-rack-mobile.png"
-              width={1122}
-              height={1402}
-            />
-            <img
-              src="/images/single-tier-revolving-belt-rack-hero.png"
-              alt="Chrome single-tier revolving belt rack"
-              loading="eager"
-              fetchPriority="high"
-              width={1254}
-              height={1254}
-              className="block h-auto w-full"
-            />
-          </picture>
         </div>
+        <img
+          src="/images/retail-supply-hero.png"
+          alt="Chrome single-tier revolving belt rack"
+          width={1938}
+          height={812}
+          loading="eager"
+          fetchPriority="high"
+          className="mt-6 block h-auto w-full md:mt-8"
+        />
       </section>
 
       <div className="flow-root">
