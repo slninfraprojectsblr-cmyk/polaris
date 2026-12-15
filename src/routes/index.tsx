@@ -126,6 +126,40 @@ function HomePage() {
           ))}
         </CardCarousel>
 
+        <WhyPolarisCarousel />
+
+        {showPortfolioSection ? (
+          <section className="shell mt-24">
+            <div className="flex flex-wrap items-end justify-between gap-6">
+              <SectionHeading eyebrow="Portfolio" title="Displays we have delivered" />
+              <Link to="/portfolio" className="text-sm font-semibold text-primary hover:underline">
+                See the full gallery →
+              </Link>
+            </div>
+            <div className="mt-10 grid gap-5 md:grid-cols-2">
+              {portfolio.map((item, i) => (
+                <figure
+                  key={item.src}
+                  className={`group relative overflow-hidden rounded-3xl shadow-soft ${i === 0 ? "md:col-span-2" : ""}`}
+                >
+                  <img
+                    src={item.src}
+                    alt={item.title}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                  <figcaption className="absolute inset-x-0 bottom-0 bg-linear-to-t from-ink/85 to-transparent p-6">
+                    <p className="text-sm font-semibold text-white">{item.title}</p>
+                    <p className="text-xs text-white/70">{item.meta}</p>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
+        ) : null}
+
+        <TestimonialMarquee />
+
         <section className="shell mt-24">
           <div className="grid gap-8 rounded-3xl border border-border bg-card p-6 shadow-soft lg:grid-cols-[0.9fr_1.1fr] lg:p-8">
             <div className="flex flex-col justify-between gap-6">
@@ -160,40 +194,6 @@ function HomePage() {
             </div>
           </div>
         </section>
-
-        <WhyPolarisCarousel />
-
-        {showPortfolioSection ? (
-          <section className="shell mt-24">
-            <div className="flex flex-wrap items-end justify-between gap-6">
-              <SectionHeading eyebrow="Portfolio" title="Displays we have delivered" />
-              <Link to="/portfolio" className="text-sm font-semibold text-primary hover:underline">
-                See the full gallery →
-              </Link>
-            </div>
-            <div className="mt-10 grid gap-5 md:grid-cols-2">
-              {portfolio.map((item, i) => (
-                <figure
-                  key={item.src}
-                  className={`group relative overflow-hidden rounded-3xl shadow-soft ${i === 0 ? "md:col-span-2" : ""}`}
-                >
-                  <img
-                    src={item.src}
-                    alt={item.title}
-                    loading="lazy"
-                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
-                  <figcaption className="absolute inset-x-0 bottom-0 bg-linear-to-t from-ink/85 to-transparent p-6">
-                    <p className="text-sm font-semibold text-white">{item.title}</p>
-                    <p className="text-xs text-white/70">{item.meta}</p>
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
-          </section>
-        ) : null}
-
-        <TestimonialMarquee />
       </div>
     </>
   );
