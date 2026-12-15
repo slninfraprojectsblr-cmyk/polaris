@@ -6,9 +6,9 @@ export function CustomSolutionsBanner() {
     <section className="shell my-16 md:my-24">
       <div className="grid overflow-hidden rounded-2xl bg-white">
         <picture className="col-start-1 row-start-1 block self-center">
-          <source media="(max-width: 767px)" srcSet="/images/custom-solutions-mobile-white.png" width={1122} height={1402} />
+          <source media="(max-width: 767px)" srcSet="/images/custom-solutions-mobile-compass-left.png" width={1122} height={1402} />
           <img
-            src="/images/custom-solutions-desktop.png"
+            src="/images/custom-solutions-desktop-waves.png"
             alt=""
             width={1939}
             height={811}
