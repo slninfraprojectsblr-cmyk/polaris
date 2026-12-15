@@ -1,28 +1,17 @@
 import { useState } from "react";
-import { Pause, Play, Quote } from "lucide-react";
+import { Quote } from "lucide-react";
 import { testimonials } from "@/lib/catalog";
 import { SectionHeading } from "./Sections";
 
 export function TestimonialMarquee() {
-  const [userPaused, setUserPaused] = useState(false);
   const [hovered, setHovered] = useState(false);
   const [pressed, setPressed] = useState(false);
   const [keyboardFocused, setKeyboardFocused] = useState(false);
-  const paused = userPaused || hovered || pressed || keyboardFocused;
+  const paused = hovered || pressed || keyboardFocused;
 
   return (
     <section id="testimonials" className="shell mt-16 scroll-mt-32">
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        <SectionHeading eyebrow="Testimonials" title="What our B2B clients say" />
-        <button
-          type="button"
-          onClick={() => setUserPaused(!paused)}
-          className="inline-flex min-h-10 items-center gap-2 rounded-full border border-border px-4 text-sm font-semibold text-primary hover:bg-accent motion-reduce:hidden"
-        >
-          {paused ? <Play className="h-4 w-4" aria-hidden="true" /> : <Pause className="h-4 w-4" aria-hidden="true" />}
-          {paused ? "Play animation" : "Pause animation"}
-        </button>
-      </div>
+      <SectionHeading eyebrow="Testimonials" title="What our B2B clients say" />
 
       <div
         className="testimonial-viewport mt-6"
