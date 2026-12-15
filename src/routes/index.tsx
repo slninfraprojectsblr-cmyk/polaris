@@ -33,56 +33,69 @@ export const Route = createFileRoute("/")({
   component: HomePage,
 });
 
+function HeroActions({ className }: { className: string }) {
+  return (
+    <div className={className}>
+      <Link
+        to="/products"
+        className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-secondary"
+      >
+        Browse Products
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          className="h-4 w-4"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
+      </Link>
+      <Link
+        to="/contact"
+        className="inline-flex min-h-11 items-center justify-center rounded-full border border-border px-6 py-3 text-sm font-semibold text-primary transition-colors hover:bg-accent"
+      >
+        Request a Quote
+      </Link>
+    </div>
+  );
+}
+
 function HomePage() {
   const showPortfolioSection = false;
   return (
     <>
       <section className="shell py-6 md:py-8">
-        <div className="flex flex-col items-start">
-          <p className="eyebrow">OUR GLOBAL RETAIL SUPPLY PARTNER</p>
-          <h1 className="mt-5 text-3xl font-bold text-foreground sm:text-4xl xl:text-5xl">
-            <span className="block">Retail fixtures and</span>
-            <span className="block">merchandising supplies</span>
-          </h1>
-          <p className="mt-5 text-base text-muted-foreground md:text-lg">Built for retail. Delivered globally.</p>
-          <div className="mt-6 flex flex-wrap gap-3 md:mt-8">
-            <Link
-              to="/products"
-              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-secondary"
-            >
-              Browse Products
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                className="h-4 w-4"
-                aria-hidden="true"
-                focusable="false"
-              >
-                <path d="M5 12h14M13 6l6 6-6 6" />
-              </svg>
-            </Link>
-            <Link
-              to="/contact"
-              className="inline-flex min-h-11 items-center justify-center rounded-full border border-border px-6 py-3 text-sm font-semibold text-primary transition-colors hover:bg-accent"
-            >
-              Request a Quote
-            </Link>
+        <div className="grid bg-[#fefefe]">
+          <img
+            src="/images/retail-supply-hero.png"
+            alt="Chrome single-tier revolving belt rack"
+            width={1938}
+            height={812}
+            loading="eager"
+            fetchPriority="high"
+            className="col-start-1 row-start-1 block h-auto w-full self-center"
+          />
+          <div className="z-10 col-start-1 row-start-1 flex w-[61%] flex-col items-start justify-center py-2 pl-2 pr-1 sm:pl-4 md:py-6 md:pl-8 lg:pl-12">
+            <p className="eyebrow text-[0.625rem] tracking-[0.08em] md:text-[0.6875rem] md:tracking-[0.18em]">
+              OUR GLOBAL RETAIL SUPPLY PARTNER
+            </p>
+            <h1 className="mt-2 text-[clamp(1rem,4.4vw,1.5rem)] font-bold leading-[1.08] text-[#1e293b] sm:text-3xl md:mt-4 md:text-4xl xl:text-5xl">
+              <span className="block">Retail fixtures and</span>
+              <span className="block">merchandising supplies</span>
+            </h1>
+            <p className="mt-2 text-xs text-[#475569] sm:text-base md:mt-4 md:text-lg">
+              Built for retail. Delivered globally.
+            </p>
+            <HeroActions className="mt-6 hidden flex-wrap gap-3 md:flex" />
           </div>
         </div>
-        <img
-          src="/images/retail-supply-hero.png"
-          alt="Chrome single-tier revolving belt rack"
-          width={1938}
-          height={812}
-          loading="eager"
-          fetchPriority="high"
-          className="mt-6 block h-auto w-full md:mt-8"
-        />
+        <HeroActions className="mt-4 flex flex-wrap gap-3 md:hidden" />
       </section>
 
       <div className="flow-root">
