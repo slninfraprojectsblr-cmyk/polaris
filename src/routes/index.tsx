@@ -1,8 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Mail, MapPin, Quote } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import { SectionHeading } from "@/components/layout/Sections";
 import { CategoryCarousel } from "@/components/layout/CategoryCarousel";
 import { WhyPolarisCarousel } from "@/components/layout/WhyPolarisCarousel";
+import { TestimonialMarquee } from "@/components/layout/TestimonialMarquee";
 import { CardCarousel, CarouselCardContent, CarouselItem, carouselCardClassName } from "@/components/layout/CardCarousel";
 import {
   categories,
@@ -10,7 +11,6 @@ import {
   featuredProducts,
   officeMapEmbedSrc,
   portfolio,
-  testimonials,
 } from "@/lib/catalog";
 
 export const Route = createFileRoute("/")({
@@ -193,23 +193,7 @@ function HomePage() {
           </section>
         ) : null}
 
-        <section className="mt-24 bg-surface py-20">
-          <div className="shell">
-            <SectionHeading eyebrow="Testimonials" title="What our B2B clients say" align="center" />
-            <div className="mt-10 grid gap-6 lg:grid-cols-3">
-              {testimonials.map((t) => (
-                <blockquote key={t.name} className="rounded-3xl border border-border bg-card p-7 shadow-soft">
-                  <Quote className="h-7 w-7 text-accent-foreground/40" aria-hidden="true" />
-                  <p className="mt-4 text-sm leading-relaxed text-foreground">{t.quote}</p>
-                  <footer className="mt-6 border-t border-border pt-4">
-                    <p className="text-sm font-semibold text-primary">{t.name}</p>
-                    <p className="text-xs text-muted-foreground">{t.role}</p>
-                  </footer>
-                </blockquote>
-              ))}
-            </div>
-          </div>
-        </section>
+        <TestimonialMarquee />
       </div>
     </>
   );

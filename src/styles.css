@@ -186,3 +186,60 @@
     transform: none;
   }
 }
+
+/* A pair of identical rows keeps the testimonials moving continuously. */
+.testimonial-viewport {
+  overflow: hidden;
+  container-type: inline-size;
+}
+
+.testimonial-track {
+  display: flex;
+  width: max-content;
+  animation: testimonial-scroll-right 100s linear infinite;
+}
+
+.testimonial-group {
+  display: flex;
+  flex: none;
+  justify-content: space-around;
+  gap: 1rem;
+  min-width: 100cqw;
+  padding-right: 1rem;
+}
+
+@keyframes testimonial-scroll-right {
+  from {
+    transform: translateX(-50%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+.testimonial-viewport[data-paused="true"] .testimonial-track,
+.testimonial-viewport[data-pressed="true"] .testimonial-track,
+.testimonial-viewport:focus-visible .testimonial-track {
+  animation-play-state: paused;
+}
+
+@media (hover: hover) {
+  .testimonial-viewport:hover .testimonial-track {
+    animation-play-state: paused;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonial-viewport {
+    overflow-x: auto;
+  }
+
+  .testimonial-track {
+    animation: none;
+  }
+
+  .testimonial-group[aria-hidden="true"] {
+    display: none;
+  }
+}
