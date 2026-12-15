@@ -52,30 +52,37 @@ export const industries = [
 export const advantages = [
   {
     title: "Canadian Company",
+    icon: "/images/why-polaris/canadian-company.png",
     copy: "Local customer support, Canadian warehousing and responsive communication for North American buyers.",
   },
   {
     title: "Global Manufacturing Network",
+    icon: "/images/why-polaris/global-manufacturing-network.png",
     copy: "Long-term manufacturing relationships that support reliable quality, capacity and competitive pricing.",
   },
   {
     title: "Product Development",
+    icon: "/images/why-polaris/product-development.png",
     copy: "Engineering, prototyping and production support to turn retail ideas into commercially ready products.",
   },
   {
     title: "Reliable Supply Chain",
+    icon: "/images/why-polaris/reliable-supply-chain.png",
     copy: "Source, import and inventory management handled end to end so programs stay on schedule.",
   },
   {
     title: "Retail Focus",
+    icon: "/images/why-polaris/retail-focus.png",
     copy: "Solutions built around grocery, pharmacy, convenience, hardware and specialty retail operations.",
   },
   {
     title: "Quality & Compliance",
+    icon: "/images/why-polaris/quality-compliance.png",
     copy: "Commercial-grade inspection standards designed to support repeat ordering and consistent execution.",
   },
   {
     title: "Procurement Support",
+    icon: "/images/why-polaris/procurement-support.png",
     copy: "A practical buying process for sourcing teams, project managers and retail procurement groups.",
   },
 ];

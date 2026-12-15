@@ -1,10 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { CheckCircle2, Mail, MapPin, Quote } from "lucide-react";
+import { Mail, MapPin, Quote } from "lucide-react";
 import { SectionHeading } from "@/components/layout/Sections";
 import { CategoryCarousel } from "@/components/layout/CategoryCarousel";
+import { WhyPolarisCarousel } from "@/components/layout/WhyPolarisCarousel";
 import { CardCarousel, CarouselCardContent, CarouselItem, carouselCardClassName } from "@/components/layout/CardCarousel";
 import {
-  advantages,
   categories,
   company,
   featuredProducts,
@@ -161,23 +161,7 @@ function HomePage() {
           </div>
         </section>
 
-        <section className="shell mt-24">
-          <SectionHeading
-            eyebrow="Why Polaris"
-            title="Local support with an established global manufacturing network"
-            copy="We combine Canadian customer service, product development support and reliable supply chain management with trusted international manufacturing relationships."
-            align="center"
-          />
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {advantages.map((a) => (
-              <div key={a.title} className="rounded-3xl border border-border bg-card p-6 shadow-soft">
-                <CheckCircle2 className="h-6 w-6 text-secondary" aria-hidden="true" />
-                <h3 className="mt-4 text-base font-semibold text-foreground">{a.title}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">{a.copy}</p>
-              </div>
-            ))}
-          </div>
-        </section>
+        <WhyPolarisCarousel />
 
         {showPortfolioSection ? (
           <section className="shell mt-24">
