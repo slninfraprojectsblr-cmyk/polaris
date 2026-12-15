@@ -2,6 +2,7 @@ import { createFileRoute, notFound, Link } from "@tanstack/react-router";
 import { CTASection, SectionHeading } from "@/components/layout/Sections";
 import { EnquiryActions, ProductCard } from "@/components/product/ProductCard";
 import { ProductGallery } from "@/components/product/ProductGallery";
+import { ProductInformation } from "@/components/product/ProductInformation";
 import { getProduct, relatedProducts, type Product } from "@/lib/catalog";
 
 export const Route = createFileRoute("/product/$slug")({
@@ -32,87 +33,65 @@ function ProductPage() {
 
   return (
     <>
-      <div className="shell pt-10">
-        <nav className="text-xs text-muted-foreground" aria-label="Breadcrumb">
-          <Link to="/products" className="hover:text-primary">
-            Products
-          </Link>
-          <span className="mx-2">/</span>
-          <Link
-            to="/products/$category"
-            params={{ category: product.categorySlug }}
-            className="hover:text-primary"
-          >
-            {product.category}
-          </Link>
-          <span className="mx-2">/</span>
-          <span className="text-foreground">{product.name}</span>
-        </nav>
-      </div>
+      <section className="shell mt-8">
+        <div className="rounded-2xl border border-border bg-white p-4 md:p-6">
+          <nav className="text-xs text-muted-foreground" aria-label="Breadcrumb">
+            <Link to="/products" className="hover:text-primary">Products</Link>
+            <span className="mx-2">/</span>
+            <Link to="/products/$category" params={{ category: product.categorySlug }} className="hover:text-primary">
+              {product.category}
+            </Link>
+            <span className="mx-2">/</span>
+            <span className="text-foreground">{product.name}</span>
+          </nav>
 
-      <section className="shell mt-8 grid gap-12 lg:grid-cols-2">
-        <ProductGallery key={product.slug} product={product} />
+          <div className="mt-5 grid items-start gap-6 md:grid-cols-2 md:gap-8">
+            <ProductGallery key={product.slug} product={product} />
+            <div>
+              <p className="eyebrow">{product.category}</p>
+              <h1 className="mt-2 text-2xl font-semibold leading-tight text-foreground md:text-3xl">{product.name}</h1>
+              <p className="mt-2 text-sm text-muted-foreground">SKU: {product.id}</p>
+              <p className="mt-4 border-t border-border pt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
+                {product.description}
+              </p>
 
-        <div>
-          <p className="eyebrow">{product.category}</p>
-          <h1 className="mt-3 text-3xl font-semibold text-foreground md:text-4xl">{product.name}</h1>
-          <p className="mt-4 text-muted-foreground">{product.description}</p>
+              <h2 className="mt-4 text-base font-semibold text-foreground">Product overview</h2>
+              <dl className="mt-2 space-y-1 text-sm">
+                {[
+                  ["Material", product.material],
+                  ["Product type", product.type],
+                  ...["MOQ", "Lead time"].map((label) => [label, product.specs.find(([key]) => key === label)?.[1]]),
+                ].map(([label, value]) => value ? (
+                  <div key={label} className="flex justify-between gap-4 rounded-lg px-2 py-2">
+                    <dt className="text-muted-foreground">{label}</dt>
+                    <dd className="text-right font-medium text-foreground">{value}</dd>
+                  </div>
+                ) : null)}
+              </dl>
 
-          <dl className="mt-6 grid grid-cols-2 gap-3">
-            <div className="rounded-2xl bg-accent p-4">
-              <dt className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Material</dt>
-              <dd className="mt-1 font-semibold text-primary">{product.material}</dd>
+              <div className="mt-5">
+                <EnquiryActions slug={product.slug} />
+              </div>
             </div>
-            <div className="rounded-2xl bg-accent p-4">
-              <dt className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Product code</dt>
-              <dd className="mt-1 font-semibold text-primary">{product.id}</dd>
-            </div>
-          </dl>
+          </div>
 
-          <div className="mt-8">
-            <EnquiryActions slug={product.slug} />
+          <div className="mt-6 grid grid-cols-3 gap-2 border-t border-border pt-5">
+            {[
+              ["Bulk Orders", "bulk-orders.jpg"],
+              ["Custom Sizing", "custom-sizing.jpg"],
+              ["Stock Supply", "stock-supply.jpg"],
+            ].map(([label, icon]) => (
+              <div key={label} className="flex flex-col items-center gap-1 text-center text-xs font-semibold text-foreground sm:text-sm">
+                <img src={`/images/product-details/${icon}`} alt="" width={40} height={40} className="h-10 w-10 object-contain mix-blend-multiply" />
+                {label}
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
-      <section className="shell mt-20 grid gap-10 lg:grid-cols-3">
-        <div className="lg:col-span-2">
-          <h2 className="text-xl font-semibold text-foreground">Specifications</h2>
-          <dl className="mt-5 overflow-hidden rounded-3xl border border-border">
-            {product.specs.map(([k, v]: string[], i: number) => (
-              <div
-                key={k}
-                className={`flex flex-wrap justify-between gap-4 px-6 py-4 text-sm ${
-                  i % 2 === 0 ? "bg-surface" : "bg-card"
-                }`}
-              >
-                <dt className="text-muted-foreground">{k}</dt>
-                <dd className="font-medium text-foreground">{v}</dd>
-              </div>
-            ))}
-          </dl>
-
-          <h2 className="mt-12 text-xl font-semibold text-foreground">Features</h2>
-          <ul className="mt-5 space-y-3">
-            {product.features.map((f: string) => (
-              <li key={f} className="flex gap-3 text-sm text-muted-foreground">
-                <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-secondary" aria-hidden="true" />
-                {f}
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        <aside>
-          <h2 className="text-xl font-semibold text-foreground">Applications</h2>
-          <ul className="mt-5 space-y-2">
-            {product.applications.map((a: string) => (
-              <li key={a} className="rounded-2xl border border-border bg-card px-4 py-3 text-sm text-foreground">
-                {a}
-              </li>
-            ))}
-          </ul>
-        </aside>
+      <section className="shell mt-8">
+        <ProductInformation key={product.slug} product={product} />
       </section>
 
       {related.length > 0 ? (

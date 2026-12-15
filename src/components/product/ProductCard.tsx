@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Heart, Mail } from "lucide-react";
+import { Heart } from "lucide-react";
 import type { Product } from "@/lib/catalog";
 import { useWishlist } from "@/hooks/useWishlist";
 
@@ -61,29 +61,30 @@ export function EnquiryActions({ slug }: { slug: string }) {
   const { has, toggle } = useWishlist();
   const active = has(slug);
   return (
-    <div className="flex flex-wrap gap-3">
+    <div className="grid grid-cols-2 gap-2">
       <Link
         to="/contact"
-        className="inline-flex items-center gap-2 rounded-full bg-secondary px-6 py-3 text-sm font-semibold text-secondary-foreground shadow-soft transition-colors hover:bg-primary"
+        className="col-span-2 inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-secondary px-4 py-3 text-sm font-semibold text-secondary-foreground transition-colors hover:bg-primary"
       >
+        <img src="/images/product-details/request-quote.svg" alt="" className="h-5 w-5" />
         Request Quote
       </Link>
       <Link
         to="/contact"
-        className="inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-semibold text-primary transition-colors hover:bg-accent"
+        className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-border px-2 py-2 text-sm font-semibold text-primary transition-colors hover:bg-accent"
       >
-        <Mail className="h-4 w-4" aria-hidden="true" />
+        <img src="/images/product-details/contact-sales.svg" alt="" className="h-4 w-4" />
         Contact Sales
       </Link>
       <button
         type="button"
         onClick={() => toggle(slug)}
         aria-pressed={active}
-        className={`inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-semibold transition-colors ${
+        className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border px-2 py-2 text-sm font-semibold transition-colors ${
           active ? "border-secondary bg-secondary text-secondary-foreground" : "border-border text-primary hover:bg-accent"
         }`}
       >
-        <Heart className={`h-4 w-4 ${active ? "fill-current" : ""}`} aria-hidden="true" />
+        <img src="/images/product-details/wishlist.svg" alt="" className={`h-4 w-4 ${active ? "brightness-0 invert" : ""}`} />
         {active ? "In Wishlist" : "Add to Wishlist"}
       </button>
     </div>
