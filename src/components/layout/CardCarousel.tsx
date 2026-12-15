@@ -82,12 +82,18 @@ export function CardCarousel({
   );
 }
 
-export function CarouselItem({ children }: { children: ReactNode }) {
-  return (
-    <li className="flex w-[44%] flex-none snap-start sm:w-[calc((100%-2rem)/3)] lg:w-[calc((100%-4rem)/5)]">
-      {children}
-    </li>
-  );
+export function CarouselItem({
+  children,
+  fullWidthOnMobile = false,
+}: {
+  children: ReactNode;
+  fullWidthOnMobile?: boolean;
+}) {
+  const width = fullWidthOnMobile
+    ? "w-full md:w-[calc((100%-2rem)/3)] lg:w-[calc((100%-4rem)/5)]"
+    : "w-[44%] sm:w-[calc((100%-2rem)/3)] lg:w-[calc((100%-4rem)/5)]";
+
+  return <li className={`flex flex-none snap-start ${width}`}>{children}</li>;
 }
 
 export function CarouselCardContent({ image, title }: { image: string; title: string }) {

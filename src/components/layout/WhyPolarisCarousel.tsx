@@ -10,13 +10,13 @@ export function WhyPolarisCarousel() {
       label="Polaris advantages"
     >
       {advantages.map((advantage) => (
-        <CarouselItem key={advantage.title}>
-          <article className="flex w-full flex-col rounded-2xl border border-border bg-transparent p-4">
+        <CarouselItem key={advantage.title} fullWidthOnMobile>
+          <article className="flex w-full flex-col rounded-2xl border border-border bg-transparent p-5 md:p-4">
             <div className="flex items-center gap-3">
               <img src={advantage.icon} alt="" width={56} height={56} loading="lazy" className="h-14 w-14 shrink-0" />
-              <h3 className="text-sm font-semibold leading-5 text-foreground">{advantage.title}</h3>
+              <h3 className="text-base font-semibold leading-6 text-foreground md:text-sm md:leading-5">{advantage.title}</h3>
             </div>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{advantage.copy}</p>
+            <p className="mt-3 text-base leading-relaxed text-muted-foreground md:text-sm">{advantage.copy}</p>
           </article>
         </CarouselItem>
       ))}
