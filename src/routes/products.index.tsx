@@ -82,10 +82,10 @@ function ProductsPage() {
           </div>
           <fieldset className="mt-5 min-w-0">
             <legend className="mb-3 text-sm font-semibold text-foreground">Filter by category</legend>
-            <div className="flex gap-2 overflow-x-auto py-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:flex-wrap lg:overflow-visible">
-              <FilterChip label="All Products" value="all" active={active} onSelect={setActive} />
+            <div className="flex gap-3 overflow-x-auto py-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:flex-wrap lg:overflow-visible">
+              <FilterThumbnail label="All Products" image="/images/all-products-icon.png" value="all" active={active} onSelect={setActive} />
               {categories.map((c) => (
-                <FilterChip key={c.slug} label={c.name} value={c.slug} active={active} onSelect={setActive} />
+                <FilterThumbnail key={c.slug} label={c.name} image={c.banner} value={c.slug} active={active} onSelect={setActive} />
               ))}
             </div>
           </fieldset>
@@ -108,13 +108,15 @@ function ProductsPage() {
   );
 }
 
-function FilterChip({
+function FilterThumbnail({
   label,
+  image,
   value,
   active,
   onSelect,
 }: {
   label: string;
+  image: string;
   value: string;
   active: string;
   onSelect: (v: string) => void;
@@ -125,11 +127,17 @@ function FilterChip({
       type="button"
       onClick={() => onSelect(value)}
       aria-pressed={on}
-      className={`shrink-0 whitespace-nowrap rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
-        on ? "bg-primary text-primary-foreground" : "border border-border text-primary hover:bg-accent"
+      aria-label={label}
+      title={label}
+      className={`flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border-2 bg-background transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:h-20 sm:w-20 ${
+        on ? "border-primary" : "border-border hover:border-secondary"
       }`}
     >
-      {label}
+      <img
+        src={image}
+        alt=""
+        className={`h-full w-full object-contain ${value === "all" ? "scale-125" : ""}`}
+      />
     </button>
   );
 }
