@@ -39,7 +39,7 @@ function CategoryPage() {
           title={`${category.name} range`}
           copy="Review the available product family and request a quotation for volumes, specifications or custom requirements."
         />
-        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-3">
           {category.products.map((p: Product) => (
             <ProductCard key={p.slug} product={p} />
           ))}

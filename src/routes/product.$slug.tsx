@@ -145,7 +145,7 @@ function ProductPage() {
       {related.length > 0 ? (
         <section className="shell mt-24">
           <SectionHeading eyebrow="Related Products" title={`More from ${product.category}`} />
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-3">
             {related.map((p: Product) => (
               <ProductCard key={p.slug} product={p} />
             ))}

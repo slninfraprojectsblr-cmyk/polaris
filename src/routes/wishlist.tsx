@@ -63,7 +63,7 @@ function WishlistPage() {
                 </button>
               </div>
             </div>
-            <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-3">
               {products.map((p) => (
                 <ProductCard key={p.slug} product={p} />
               ))}
