@@ -74,16 +74,14 @@ export function CategoryCarousel({ categories }: { categories: Category[] }) {
             <Link
               to="/products/$category"
               params={{ category: category.slug }}
-              className="group flex w-full flex-col overflow-hidden rounded-2xl border border-border bg-card transition-colors hover:border-primary"
+              className="flex w-full flex-col rounded-2xl border border-border bg-card transition-colors hover:border-primary"
             >
-              <div className="aspect-4/3 overflow-hidden bg-surface">
-                <img
-                  src={category.banner}
-                  alt=""
-                  loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105 motion-reduce:transition-none"
-                />
-              </div>
+              <img
+                src={category.banner}
+                alt=""
+                loading="lazy"
+                className="block h-auto w-full rounded-t-2xl"
+              />
               <h3 className="flex flex-1 items-center px-3 py-3 text-sm font-semibold leading-5 text-foreground">
                 {category.name}
               </h3>
