@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
-import { Search } from "lucide-react";
+import { Search, X } from "lucide-react";
 import { CTASection, PageHero } from "@/components/layout/Sections";
 import { ProductCard } from "@/components/product/ProductCard";
 import { allProducts, categories } from "@/lib/catalog";
@@ -35,6 +35,7 @@ function ProductsPage() {
         (active === "all" || p.categorySlug === active) &&
         (q === "" ||
           p.name.toLowerCase().includes(q) ||
+          p.id.toLowerCase().includes(q) ||
           p.material.toLowerCase().includes(q) ||
           p.type.toLowerCase().includes(q)),
     );
@@ -50,26 +51,44 @@ function ProductsPage() {
       />
 
       <section className="shell mt-12">
-        <div className="flex flex-col gap-4 rounded-3xl border border-border bg-card p-5 shadow-soft md:flex-row md:items-center md:justify-between">
-          <div className="flex flex-wrap gap-2">
-            <FilterChip label="All Products" value="all" active={active} onSelect={setActive} />
-            {categories.map((c) => (
-              <FilterChip key={c.slug} label={c.name} value={c.slug} active={active} onSelect={setActive} />
-            ))}
-          </div>
-          <label className="relative md:w-72">
-            <span className="sr-only">Search products</span>
+        <div className="rounded-3xl border border-border bg-card p-4 shadow-soft sm:p-6">
+          <div className="relative">
             <Search
-              className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground"
+              className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-primary"
               aria-hidden="true"
             />
             <input
+              type="search"
+              aria-label="Search products"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search products…"
-              className="w-full rounded-full border border-border bg-background py-2.5 pl-11 pr-4 text-sm outline-none focus:border-secondary focus:ring-2 focus:ring-ring/30"
+              placeholder="Search products by name, material or code…"
+              className="h-14 w-full rounded-2xl border border-border bg-background pl-12 pr-12 text-base outline-none focus:border-secondary focus:ring-2 focus:ring-ring/30 [&::-webkit-search-cancel-button]:hidden"
             />
-          </label>
+            {query ? (
+              <button
+                type="button"
+                onClick={(e) => {
+                  const input = e.currentTarget.parentElement?.querySelector("input");
+                  setQuery("");
+                  input?.focus();
+                }}
+                aria-label="Clear search"
+                className="absolute right-3 top-1/2 inline-flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full text-muted-foreground hover:bg-accent hover:text-primary"
+              >
+                <X className="h-4 w-4" aria-hidden="true" />
+              </button>
+            ) : null}
+          </div>
+          <fieldset className="mt-5 min-w-0">
+            <legend className="mb-3 text-sm font-semibold text-foreground">Filter by category</legend>
+            <div className="flex flex-wrap gap-2">
+              <FilterChip label="All Products" value="all" active={active} onSelect={setActive} />
+              {categories.map((c) => (
+                <FilterChip key={c.slug} label={c.name} value={c.slug} active={active} onSelect={setActive} />
+              ))}
+            </div>
+          </fieldset>
         </div>
 
         <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
