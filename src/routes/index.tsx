@@ -38,7 +38,7 @@ function HeroActions({ className }: { className: string }) {
     <div className={className}>
       <Link
         to="/products"
-        className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-secondary"
+        className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-primary px-3 py-2 text-xs font-semibold text-primary-foreground transition-colors hover:bg-secondary md:px-6 md:py-3 md:text-sm"
       >
         Browse Products
         <svg
@@ -58,7 +58,7 @@ function HeroActions({ className }: { className: string }) {
       </Link>
       <Link
         to="/contact"
-        className="inline-flex min-h-11 items-center justify-center rounded-full border border-border px-6 py-3 text-sm font-semibold text-primary transition-colors hover:bg-accent"
+        className="inline-flex min-h-11 items-center justify-center rounded-full border border-border px-3 py-2 text-xs font-semibold text-primary transition-colors hover:bg-accent md:px-6 md:py-3 md:text-sm"
       >
         Request a Quote
       </Link>
@@ -71,31 +71,38 @@ function HomePage() {
   return (
     <>
       <section className="shell py-6 md:py-8">
-        <div className="grid bg-[#fefefe]">
-          <img
-            src="/images/retail-supply-hero.png"
-            alt="Chrome single-tier revolving belt rack"
-            width={1938}
-            height={812}
-            loading="eager"
-            fetchPriority="high"
-            className="col-start-1 row-start-1 block h-auto w-full self-center"
-          />
-          <div className="z-10 col-start-1 row-start-1 flex w-[61%] flex-col items-start justify-center py-2 pl-2 pr-1 sm:pl-4 md:py-6 md:pl-8 lg:pl-12">
+        <div className="grid bg-[#f8f8f8] md:bg-[#fefefe]">
+          <picture className="col-start-1 row-start-1 block self-center">
+            <source
+              media="(max-width: 767px)"
+              srcSet="/images/single-tier-revolving-belt-rack-mobile.png"
+              width={1122}
+              height={1402}
+            />
+            <img
+              src="/images/retail-supply-hero.png"
+              alt="Chrome single-tier revolving belt rack"
+              width={1938}
+              height={812}
+              loading="eager"
+              fetchPriority="high"
+              className="block h-auto w-full"
+            />
+          </picture>
+          <div className="z-10 col-start-1 row-start-1 flex w-[55%] flex-col items-start justify-center py-2 pl-2 pr-1 sm:pl-4 md:w-[61%] md:py-6 md:pl-8 lg:pl-12">
             <p className="eyebrow text-[0.625rem] tracking-[0.08em] md:text-[0.6875rem] md:tracking-[0.18em]">
               OUR GLOBAL RETAIL SUPPLY PARTNER
             </p>
-            <h1 className="mt-2 text-[clamp(1rem,4.4vw,1.5rem)] font-bold leading-[1.08] text-[#1e293b] sm:text-3xl md:mt-4 md:text-4xl xl:text-5xl">
+            <h1 className="mt-2 text-[clamp(1.125rem,5vw,2rem)] font-bold leading-[1.08] text-[#1e293b] sm:text-3xl md:mt-4 md:text-4xl xl:text-5xl">
               <span className="block">Retail fixtures and</span>
               <span className="block">merchandising supplies</span>
             </h1>
             <p className="mt-2 text-xs text-[#475569] sm:text-base md:mt-4 md:text-lg">
               Built for retail. Delivered globally.
             </p>
-            <HeroActions className="mt-6 hidden flex-wrap gap-3 md:flex" />
+            <HeroActions className="mt-4 flex flex-col items-start gap-2 md:mt-6 md:flex-row md:flex-wrap md:gap-3" />
           </div>
         </div>
-        <HeroActions className="mt-4 flex flex-wrap gap-3 md:hidden" />
       </section>
 
       <div className="flow-root">
