@@ -1,5 +1,4 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Mail, MapPin } from "lucide-react";
 import { SectionHeading } from "@/components/layout/Sections";
 import { CategoryCarousel } from "@/components/layout/CategoryCarousel";
 import { WhyPolarisCarousel } from "@/components/layout/WhyPolarisCarousel";
@@ -174,23 +173,37 @@ function HomePage() {
         <TestimonialMarquee />
 
         <section className="shell mt-24">
-          <div className="grid gap-8 rounded-3xl border border-border bg-card p-6 shadow-soft lg:grid-cols-[0.9fr_1.1fr] lg:p-8">
-            <div className="flex flex-col justify-between gap-6">
+          <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+            <div className="flex flex-col gap-6">
               <div>
                 <p className="eyebrow">Contact Us</p>
                 <h2 className="mt-3 text-2xl font-semibold text-foreground md:text-4xl">Get in touch</h2>
               </div>
 
               <div className="grid gap-4 sm:grid-cols-2">
-                <div className="rounded-3xl border border-border bg-surface p-6">
-                  <MapPin className="h-5 w-5 text-secondary" aria-hidden="true" />
+                <div className="min-w-0 rounded-2xl border border-border bg-surface p-5">
+                  <img
+                    src="/images/contact-location-icon.png"
+                    alt=""
+                    width={40}
+                    height={40}
+                    loading="lazy"
+                    className="h-10 w-10 object-contain"
+                  />
                   <h3 className="mt-4 text-sm font-semibold uppercase tracking-wider text-primary">Address</h3>
                   <p className="mt-3 text-base leading-relaxed text-foreground">{company.address}</p>
                 </div>
-                <div className="rounded-3xl border border-border bg-surface p-6">
-                  <Mail className="h-5 w-5 text-secondary" aria-hidden="true" />
+                <div className="min-w-0 rounded-2xl border border-border bg-surface p-5">
+                  <img
+                    src="/images/contact-email-icon.png"
+                    alt=""
+                    width={40}
+                    height={40}
+                    loading="lazy"
+                    className="h-10 w-10 object-contain"
+                  />
                   <h3 className="mt-4 text-sm font-semibold uppercase tracking-wider text-primary">Email</h3>
-                  <a href={`mailto:${company.email}`} className="mt-3 block text-base font-semibold text-foreground hover:text-primary">
+                  <a href={`mailto:${company.email}`} className="mt-3 block text-base font-semibold text-foreground [overflow-wrap:anywhere] hover:text-primary">
                     {company.email}
                   </a>
                 </div>
