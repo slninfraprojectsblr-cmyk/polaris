@@ -91,7 +91,7 @@ export function CarouselItem({
 }) {
   const width = fullWidthOnMobile
     ? "w-full md:w-[calc((100%-2rem)/3)] lg:w-[calc((100%-4rem)/5)]"
-    : "w-[44%] sm:w-[calc((100%-2rem)/3)] lg:w-[calc((100%-4rem)/5)]";
+    : "w-[calc((100%-1rem)/2)] md:w-[calc((100%-2rem)/3)] lg:w-[calc((100%-4rem)/5)]";
 
   return <li className={`flex flex-none snap-start ${width}`}>{children}</li>;
 }
