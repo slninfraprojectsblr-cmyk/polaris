@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, CheckCircle2, Mail, MapPin, Quote } from "lucide-react";
+import { CheckCircle2, Mail, MapPin, Quote } from "lucide-react";
 import { SectionHeading } from "@/components/layout/Sections";
+import { CategoryCarousel } from "@/components/layout/CategoryCarousel";
 import { ProductCard } from "@/components/product/ProductCard";
 import {
   advantages,
@@ -89,40 +90,7 @@ function HomePage() {
       </section>
 
       <div className="relative z-10 flow-root bg-background">
-        <section className="shell mt-20">
-          <SectionHeading
-            eyebrow="Our Categories"
-            title="Our range"
-            copy="Browse the range Polaris supplies for store fixtures, shelf presentation and dependable replenishment."
-          />
-          <div className="mt-10 flex flex-wrap justify-center gap-6">
-            {categories.map((cat) => (
-              <Link
-                key={cat.slug}
-                to="/products/$category"
-                params={{ category: cat.slug }}
-                className="group flex w-full max-w-[24rem] flex-col overflow-hidden rounded-3xl border border-border bg-card shadow-soft transition-all hover:-translate-y-1 hover:shadow-lift sm:w-[calc(50%-0.75rem)] xl:w-[calc(33.333%-1rem)]"
-              >
-                <div className="aspect-square overflow-hidden">
-                  <img
-                    src={cat.banner}
-                    alt={cat.name}
-                    loading="lazy"
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                </div>
-                <div className="p-6">
-                  <h3 className="text-lg font-semibold text-foreground">{cat.name}</h3>
-                  <p className="mt-2 text-sm text-muted-foreground">{cat.description}</p>
-                  <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary">
-                    View category
-                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
-                  </span>
-                </div>
-              </Link>
-            ))}
-          </div>
-        </section>
+        <CategoryCarousel categories={categories} />
 
         <section className="shell mt-24">
           <div className="grid gap-8 rounded-3xl border border-border bg-card p-6 shadow-soft lg:grid-cols-[0.9fr_1.1fr] lg:p-8">
