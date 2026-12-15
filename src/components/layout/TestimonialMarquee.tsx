@@ -4,8 +4,11 @@ import { testimonials } from "@/lib/catalog";
 import { SectionHeading } from "./Sections";
 
 export function TestimonialMarquee() {
-  const [paused, setPaused] = useState(false);
+  const [userPaused, setUserPaused] = useState(false);
+  const [hovered, setHovered] = useState(false);
   const [pressed, setPressed] = useState(false);
+  const [keyboardFocused, setKeyboardFocused] = useState(false);
+  const paused = userPaused || hovered || pressed || keyboardFocused;
 
   return (
     <section id="testimonials" className="shell mt-16 scroll-mt-32">
@@ -13,21 +16,28 @@ export function TestimonialMarquee() {
         <SectionHeading eyebrow="Testimonials" title="What our B2B clients say" />
         <button
           type="button"
-          onClick={() => setPaused((value) => !value)}
+          onClick={() => setUserPaused(!paused)}
           className="inline-flex min-h-10 items-center gap-2 rounded-full border border-border px-4 text-sm font-semibold text-primary hover:bg-accent motion-reduce:hidden"
         >
           {paused ? <Play className="h-4 w-4" aria-hidden="true" /> : <Pause className="h-4 w-4" aria-hidden="true" />}
-          {paused ? "Resume animation" : "Pause animation"}
+          {paused ? "Play animation" : "Pause animation"}
         </button>
       </div>
 
       <div
         className="testimonial-viewport mt-6"
         data-paused={paused}
-        data-pressed={pressed}
         tabIndex={0}
         role="region"
         aria-label="Client testimonials"
+        onPointerEnter={(event) => {
+          if (event.pointerType === "mouse" || event.pointerType === "pen") {
+            setHovered(true);
+          }
+        }}
+        onPointerLeave={() => setHovered(false)}
+        onFocus={(event) => setKeyboardFocused(event.currentTarget.matches(":focus-visible"))}
+        onBlur={() => setKeyboardFocused(false)}
         onPointerDown={(event) => {
           setPressed(true);
           event.currentTarget.setPointerCapture(event.pointerId);

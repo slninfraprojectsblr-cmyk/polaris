@@ -218,16 +218,8 @@
   }
 }
 
-.testimonial-viewport[data-paused="true"] .testimonial-track,
-.testimonial-viewport[data-pressed="true"] .testimonial-track,
-.testimonial-viewport:focus-visible .testimonial-track {
+.testimonial-viewport[data-paused="true"] .testimonial-track {
   animation-play-state: paused;
-}
-
-@media (hover: hover) {
-  .testimonial-viewport:hover .testimonial-track {
-    animation-play-state: paused;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
