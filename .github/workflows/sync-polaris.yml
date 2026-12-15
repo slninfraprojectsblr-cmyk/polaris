@@ -1,0 +1,33 @@
+name: Sync Polaris Repository
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: polaris-repository-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository != 'slninfraprojectsblr-cmyk/polaris'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Sync to destination repository
+        env:
+          SYNC_TOKEN: ${{ secrets.SYNC_TOKEN }}
+        run: |
+          git remote add destination "https://x-access-token:${SYNC_TOKEN}@github.com/slninfraprojectsblr-cmyk/polaris.git"
+          git push destination HEAD:main
