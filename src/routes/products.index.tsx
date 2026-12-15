@@ -82,10 +82,10 @@ function ProductsPage() {
           </div>
           <fieldset className="mt-5 min-w-0">
             <legend className="mb-3 text-sm font-semibold text-foreground">Filter by category</legend>
-            <div className="flex gap-3 overflow-x-auto py-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:flex-wrap lg:overflow-visible">
-              <FilterThumbnail label="All Products" image="/images/all-products-icon.png" value="all" active={active} onSelect={setActive} />
+            <div className="flex gap-3 overflow-x-auto py-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:flex-wrap md:overflow-visible">
+              <FilterOption label="All Products" image="/images/all-products-icon.png" value="all" active={active} onSelect={setActive} />
               {categories.map((c) => (
-                <FilterThumbnail key={c.slug} label={c.name} image={c.banner} value={c.slug} active={active} onSelect={setActive} />
+                <FilterOption key={c.slug} label={c.name} image={c.banner} value={c.slug} active={active} onSelect={setActive} />
               ))}
             </div>
           </fieldset>
@@ -108,7 +108,7 @@ function ProductsPage() {
   );
 }
 
-function FilterThumbnail({
+function FilterOption({
   label,
   image,
   value,
@@ -129,15 +129,16 @@ function FilterThumbnail({
       aria-pressed={on}
       aria-label={label}
       title={label}
-      className={`flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border-2 bg-background transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:h-20 sm:w-20 ${
-        on ? "border-primary" : "border-border hover:border-secondary"
+      className={`flex aspect-square w-16 shrink-0 items-center justify-center rounded-xl border-2 bg-background transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:w-20 md:aspect-auto md:w-auto md:rounded-full md:border md:px-4 md:py-2 md:text-sm md:font-semibold ${
+        on ? "border-primary md:bg-primary md:text-primary-foreground" : "border-border hover:border-secondary md:text-primary md:hover:bg-accent"
       }`}
     >
       <img
         src={image}
         alt=""
-        className={`h-full w-full object-contain ${value === "all" ? "scale-125" : ""}`}
+        className="h-full w-full rounded-lg object-contain md:hidden"
       />
+      <span className="hidden whitespace-nowrap md:inline">{label}</span>
     </button>
   );
 }
