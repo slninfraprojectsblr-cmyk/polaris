@@ -45,7 +45,7 @@ export function ProductInformation({ product }: { product: Product }) {
 
   return (
     <div className="rounded-2xl border border-border bg-white p-4 md:p-6">
-      <div role="tablist" aria-label="Product information" className="flex flex-wrap gap-2">
+      <div role="tablist" aria-label="Product information" className="flex w-full flex-nowrap gap-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:w-fit md:overflow-visible">
         {tabs.map((tab, index) => (
           <button
             key={tab}
@@ -57,8 +57,8 @@ export function ProductInformation({ product }: { product: Product }) {
             tabIndex={active === index ? 0 : -1}
             onClick={() => setActive(index)}
             onKeyDown={handleKeyDown}
-            className={`rounded-lg border-b-2 px-4 py-2 text-sm font-semibold transition-colors hover:bg-accent active:bg-accent ${
-              active === index ? "border-primary text-primary" : "border-transparent text-muted-foreground"
+            className={`shrink-0 rounded-lg px-3 py-2 text-sm font-semibold transition-colors hover:bg-accent active:bg-accent ${
+              active === index ? "bg-accent text-primary" : "text-muted-foreground"
             }`}
           >
             {tab}
