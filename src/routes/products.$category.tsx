@@ -1,5 +1,6 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
-import { CTASection, PageHero, SectionHeading } from "@/components/layout/Sections";
+import { PageHero, SectionHeading } from "@/components/layout/Sections";
+import { CustomSolutionsBanner } from "@/components/product/CustomSolutionsBanner";
 import { ProductCard } from "@/components/product/ProductCard";
 import { getCategory, type Product } from "@/lib/catalog";
 
@@ -46,7 +47,7 @@ function CategoryPage() {
         </div>
       </section>
 
-      <CTASection />
+      <CustomSolutionsBanner catalogueHref="/products#product-catalogue" />
     </>
   );
 }

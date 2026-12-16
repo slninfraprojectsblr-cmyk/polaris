@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-import { Link } from "@tanstack/react-router";
 
 export function PageHero({
   eyebrow,
@@ -51,35 +50,5 @@ export function SectionHeading({
       <h2 className="mt-3 text-2xl font-semibold text-foreground md:text-4xl">{title}</h2>
       {copy ? <p className="mt-4 text-muted-foreground">{copy}</p> : null}
     </div>
-  );
-}
-
-export function CTASection({ showBrowseCatalogue = true }: { showBrowseCatalogue?: boolean } = {}) {
-  return (
-    <section className="shell my-24">
-      <div className="blue-wash relative overflow-hidden rounded-4xl px-8 py-14 text-center shadow-lift md:px-16 md:py-20">
-        <h2 className="text-2xl font-semibold text-white md:text-4xl">Need Custom Retail Solutions?</h2>
-        <p className="mx-auto mt-4 max-w-xl text-white/80">
-          Send us your drawings, dimensions or a photo of your retail program. Our team returns a full quotation with
-          tooling costs and lead times within one business day.
-        </p>
-        <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <Link
-            to="/contact"
-            className="rounded-full bg-white px-7 py-3 text-sm font-semibold text-primary shadow-soft transition-transform hover:-translate-y-0.5"
-          >
-            Request a Quote
-          </Link>
-          {showBrowseCatalogue ? (
-            <Link
-              to="/products"
-              className="rounded-full border border-white/40 px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/15"
-            >
-              Browse Catalogue
-            </Link>
-          ) : null}
-        </div>
-      </div>
-    </section>
   );
 }

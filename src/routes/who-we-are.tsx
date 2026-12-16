@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { CTASection, PageHero, SectionHeading } from "@/components/layout/Sections";
+import { PageHero, SectionHeading } from "@/components/layout/Sections";
+import { CustomSolutionsBanner } from "@/components/product/CustomSolutionsBanner";
 
 export const Route = createFileRoute("/who-we-are")({
   head: () => ({
@@ -110,7 +111,7 @@ function WhoWeArePage() {
         </div>
       </section>
 
-      <CTASection />
+      <CustomSolutionsBanner catalogueHref="/products#product-catalogue" />
     </>
   );
 }

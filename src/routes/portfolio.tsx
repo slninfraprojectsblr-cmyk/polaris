@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { CTASection, PageHero } from "@/components/layout/Sections";
+import { PageHero } from "@/components/layout/Sections";
+import { CustomSolutionsBanner } from "@/components/product/CustomSolutionsBanner";
 import { portfolio } from "@/lib/catalog";
 
 export const Route = createFileRoute("/portfolio")({
@@ -52,7 +53,7 @@ function PortfolioPage() {
         ))}
       </section>
 
-      <CTASection />
+      <CustomSolutionsBanner catalogueHref="/products#product-catalogue" />
     </>
   );
 }

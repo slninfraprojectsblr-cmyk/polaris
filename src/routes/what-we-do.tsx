@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Boxes, Factory, Ruler, Truck, Wrench, LineChart, Globe, ShieldCheck } from "lucide-react";
-import { CTASection, PageHero, SectionHeading } from "@/components/layout/Sections";
+import { PageHero, SectionHeading } from "@/components/layout/Sections";
+import { CustomSolutionsBanner } from "@/components/product/CustomSolutionsBanner";
 import { categories } from "@/lib/catalog";
 
 export const Route = createFileRoute("/what-we-do")({
@@ -129,7 +130,7 @@ function WhatWeDoPage() {
         </div>
       </section>
 
-      <CTASection />
+      <CustomSolutionsBanner catalogueHref="/products#product-catalogue" />
     </>
   );
 }
