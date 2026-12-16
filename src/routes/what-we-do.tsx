@@ -86,8 +86,8 @@ function WhatWeDoPage() {
         </Link>
       </PageHero>
 
-      <section className="shell mt-20 grid gap-12 lg:grid-cols-2">
-        <div>
+      <section className="shell mt-20 grid gap-12 lg:grid-cols-2 lg:items-start">
+        <div className="lg:sticky lg:top-32 lg:self-start">
           <SectionHeading
             eyebrow="Our Role"
             title="A commercial partner for sourcing, production and delivery"
