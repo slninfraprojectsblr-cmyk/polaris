@@ -1,5 +1,6 @@
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
-import { CTASection, SectionHeading } from "@/components/layout/Sections";
+import { SectionHeading } from "@/components/layout/Sections";
+import { CustomSolutionsBanner } from "@/components/product/CustomSolutionsBanner";
 import { EnquiryActions, ProductCard } from "@/components/product/ProductCard";
 import { ProductGallery } from "@/components/product/ProductGallery";
 import { ProductInformation } from "@/components/product/ProductInformation";
@@ -105,7 +106,7 @@ function ProductPage() {
         </section>
       ) : null}
 
-      <CTASection />
+      <CustomSolutionsBanner catalogueHref="/products#product-catalogue" />
     </>
   );
 }

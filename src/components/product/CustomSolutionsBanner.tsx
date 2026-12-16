@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { Clock3 } from "lucide-react";
 
-export function CustomSolutionsBanner() {
+export function CustomSolutionsBanner({ catalogueHref = "#product-catalogue" }: { catalogueHref?: string }) {
   return (
     <section className="shell my-16 md:my-24">
       <div className="grid overflow-hidden rounded-2xl bg-white">
@@ -25,7 +25,7 @@ export function CustomSolutionsBanner() {
             <Link to="/contact" className="inline-flex min-h-11 items-center justify-center rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold text-white hover:bg-secondary max-[380px]:px-2.5 max-[380px]:text-xs">
               Request a Quote
             </Link>
-            <a href="#product-catalogue" className="inline-flex min-h-11 items-center justify-center rounded-lg border border-primary px-4 py-2.5 text-sm font-semibold text-primary hover:bg-accent max-[380px]:px-2.5 max-[380px]:text-xs">
+            <a href={catalogueHref} className="inline-flex min-h-11 items-center justify-center rounded-lg border border-primary px-4 py-2.5 text-sm font-semibold text-primary hover:bg-accent max-[380px]:px-2.5 max-[380px]:text-xs">
               Browse Catalogue
             </a>
           </div>
