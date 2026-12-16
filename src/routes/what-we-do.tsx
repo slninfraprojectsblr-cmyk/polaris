@@ -122,8 +122,17 @@ function WhatWeDoPage() {
               params={{ category: c.slug }}
               className="rounded-3xl border border-border bg-card p-6 shadow-soft transition-all hover:-translate-y-1 hover:shadow-lift"
             >
-              <p className="eyebrow">Product family</p>
-              <h3 className="mt-3 text-lg font-semibold text-foreground">{c.name}</h3>
+              <div className="flex items-start justify-between gap-4">
+                <h3 className="text-lg font-semibold text-foreground">{c.name}</h3>
+                <img
+                  src={c.banner}
+                  alt=""
+                  width={72}
+                  height={72}
+                  loading="lazy"
+                  className="h-[4.5rem] w-[4.5rem] shrink-0 object-contain"
+                />
+              </div>
               <p className="mt-2 text-sm text-muted-foreground">{c.description}</p>
             </Link>
           ))}
