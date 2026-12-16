@@ -114,26 +114,26 @@ function WhatWeDoPage() {
 
       <section className="shell mt-24">
         <SectionHeading eyebrow="Product Families" title="What we supply" />
-        <div className="mt-10 grid gap-6 md:grid-cols-3">
+        <div className="mt-8 grid auto-rows-fr gap-5 md:grid-cols-3">
           {categories.map((c) => (
             <Link
               key={c.slug}
               to="/products/$category"
               params={{ category: c.slug }}
-              className="rounded-3xl border border-border bg-card p-6 shadow-soft transition-all hover:-translate-y-1 hover:shadow-lift"
+              className="flex h-full flex-col rounded-3xl border border-border bg-card p-5 shadow-soft transition-all hover:-translate-y-1 hover:shadow-lift sm:p-6"
             >
-              <div className="flex items-start justify-between gap-4">
-                <h3 className="text-lg font-semibold text-foreground">{c.name}</h3>
+              <div className="flex min-h-14 items-start justify-between gap-3">
+                <h3 className="pt-1 text-lg font-semibold leading-snug text-foreground">{c.name}</h3>
                 <img
                   src={c.banner}
                   alt=""
-                  width={72}
-                  height={72}
+                  width={56}
+                  height={56}
                   loading="lazy"
-                  className="h-[4.5rem] w-[4.5rem] shrink-0 object-contain"
+                  className="h-14 w-14 shrink-0 object-contain"
                 />
               </div>
-              <p className="mt-2 text-sm text-muted-foreground">{c.description}</p>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{c.description}</p>
             </Link>
           ))}
         </div>
